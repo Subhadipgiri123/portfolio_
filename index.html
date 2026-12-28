@@ -3,15 +3,17 @@
 <head>
 <meta charset="UTF-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-<meta name="description" content="Portfolio of Subhadip Giri — BCA Student and Full-Stack Web Developer proficient in PHP, Laravel, MySQL, and modern web applications." />
+<meta name="description" content="Portfolio of Subhadip Giri — BCA Student and Full-Stack Web Developer proficient in PHP, Laravel, MySQL, and AI-powered web applications including LifeCart." />
 <meta name="author" content="Subhadip Giri" />
-<meta property="og:title" content="Subhadip Giri — Full-Stack Web Developer | Laravel &amp; PHP" />
-<meta property="og:description" content="Portfolio of Subhadip Giri — BCA student and developer specializing in PHP, Laravel, MySQL, data-driven systems, and creative digital experiences." />
+<meta name="theme-color" content="#090B10" />
+<meta property="og:title" content="Subhadip Giri — Full-Stack Web Developer | Laravel, PHP &amp; LifeCart" />
+<meta property="og:description" content="Explore LifeCart, Sunrise Health Center, Campus Exchange, Blinkit UI Clone, and full-stack engineering work by Subhadip Giri." />
 <meta property="og:type" content="website" />
-<title>Subhadip Giri — Full-Stack Developer | Laravel &amp; PHP</title>
+<title>Subhadip Giri — Full-Stack Developer | Laravel, PHP &amp; LifeCart</title>
+<link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Cdefs%3E%3ClinearGradient id='g' x1='0' y1='0' x2='1' y2='1'%3E%3Cstop offset='0%25' stop-color='%236C63FF'/%3E%3Cstop offset='100%25' stop-color='%2322D3EE'/%3E%3C/linearGradient%3E%3C/defs%3E%3Crect width='64' height='64' rx='16' fill='%23090B10'/%3E%3Ctext x='50%25' y='54%25' text-anchor='middle' dominant-baseline='middle' font-family='system-ui,sans-serif' font-weight='800' font-size='26' fill='url(%23g)'%3ESG%3C/text%3E%3C/svg%3E" />
 <link rel="preconnect" href="https://fonts.googleapis.com" />
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&family=JetBrains+Mono:wght@500;600;700;800&family=Outfit:wght@400;500;600;700;800&family=Plus+Jakarta+Sans:wght@500;600;700;800;900&family=Sora:wght@600;700;800&family=Syne:wght@700;800&display=swap" rel="stylesheet" />
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@500;600;700&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap" rel="stylesheet" />
 <link rel="stylesheet" href="css/variables.css" />
 <link rel="stylesheet" href="css/reset.css" />
 <link rel="stylesheet" href="css/animations.css" />
@@ -27,16 +29,18 @@
   })();
 </script>
 </head>
-<body class="loading">
+<body>
 
+<div class="scroll-progress" id="scroll-progress" aria-hidden="true"></div>
 <div id="cursor-dot" aria-hidden="true"></div>
 <div id="cursor-ring" aria-hidden="true"></div>
 
 <!-- LOADER -->
 <div id="loader" role="status" aria-label="Loading portfolio">
   <div class="loader__inner">
+    <div class="loader__monogram">SG</div>
     <div class="loader__name">SUBHADIP GIRI</div>
-    <div class="loader__sub">Full-Stack Developer &bull; Loading digital workspace...</div>
+    <div class="loader__sub">Full-Stack Engineer &bull; Laravel &amp; PHP</div>
     <div class="loader__bar"><div class="loader__fill"></div></div>
   </div>
 </div>
@@ -46,40 +50,46 @@
   <div class="navbar__container">
     <a href="#hero" class="navbar__brand" aria-label="Subhadip Giri Home">
       <div class="navbar__avatar-wrap">
-        <img src="images/my_picture.png" alt="Subhadip Giri" class="navbar__avatar" width="34" height="34" />
+        <img src="images/my_picture.png" alt="Subhadip Giri" class="navbar__avatar" width="36" height="36" />
         <span class="navbar__avatar-beacon" aria-hidden="true"></span>
       </div>
       <div class="navbar__brand-info">
         <span class="navbar__brand-text">SUBHADIP GIRI</span>
-        <span class="navbar__brand-status">FULL-STACK</span>
+        <span class="navbar__brand-status">FULL-STACK DEV</span>
       </div>
     </a>
 
     <div class="navbar__center">
       <ul class="navbar__links" role="list">
-        <li><a href="#hero"         class="navbar__link" data-nav="hero">Home</a></li>
-        <li><a href="#projects"     class="navbar__link" data-nav="projects">Projects</a></li>
-        <li><a href="#skills"       class="navbar__link" data-nav="skills">Skills</a></li>
-        <li><a href="#process"      class="navbar__link" data-nav="process">Approach</a></li>
-        <li><a href="#experience"   class="navbar__link" data-nav="experience">Experience</a></li>
-        <li><a href="#about"        class="navbar__link" data-nav="about">About</a></li>
-        <li><a href="#contact"      class="navbar__link" data-nav="contact">Contact</a></li>
+        <li><a href="#hero" class="navbar__link" data-nav="hero">Home</a></li>
+        <li><a href="#lifecart" class="navbar__link navbar__link--highlight" data-nav="lifecart">LifeCart</a></li>
+        <li><a href="#projects" class="navbar__link" data-nav="projects">Projects</a></li>
+        <li><a href="#skills" class="navbar__link" data-nav="skills">Skills</a></li>
+        <li><a href="#process" class="navbar__link" data-nav="process">Approach</a></li>
+        <li><a href="#experience" class="navbar__link" data-nav="experience">Experience</a></li>
+        <li><a href="#about" class="navbar__link" data-nav="about">About</a></li>
+        <li><a href="#contact" class="navbar__link" data-nav="contact">Contact</a></li>
       </ul>
     </div>
 
     <div class="navbar__actions">
-      <!-- Premium Dual Segment Theme Switcher -->
+      <button class="cmd-trigger" id="cmd-trigger" aria-label="Open quick command palette (Ctrl+K)" title="Quick Search & Actions (Ctrl+K)">
+        <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.3-4.3"/></svg>
+        <span class="cmd-trigger__kbd">Ctrl K</span>
+      </button>
+
       <div class="theme-switch" id="theme-switch" role="group" aria-label="Theme Mode Selection">
         <button class="theme-switch__option theme-switch__option--dark" data-theme-set="dark" aria-label="Dark theme" title="Switch to Dark Mode">
-          <svg class="theme-switch__icon" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/></svg>
+          <svg class="theme-switch__icon" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/></svg>
           <span class="theme-switch__text">Dark</span>
         </button>
         <button class="theme-switch__option theme-switch__option--light" data-theme-set="light" aria-label="Light theme" title="Switch to Light Mode">
-          <svg class="theme-switch__icon" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="5"/><line x1="12" y1="1" x2="12" y2="3"/><line x1="12" y1="21" x2="12" y2="23"/><line x1="4.22" y1="4.22" x2="5.64" y2="5.64"/><line x1="18.36" y1="18.36" x2="19.78" y2="19.78"/><line x1="1" y1="12" x2="3" y2="12"/><line x1="21" y1="12" x2="23" y2="12"/><line x1="4.22" y1="19.78" x2="5.64" y2="18.36"/><line x1="18.36" y1="5.64" x2="19.78" y2="4.22"/></svg>
+          <svg class="theme-switch__icon" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="5"/><line x1="12" y1="1" x2="12" y2="3"/><line x1="12" y1="21" x2="12" y2="23"/><line x1="4.22" y1="4.22" x2="5.64" y2="5.64"/><line x1="18.36" y1="18.36" x2="19.78" y2="19.78"/><line x1="1" y1="12" x2="3" y2="12"/><line x1="21" y1="12" x2="23" y2="12"/><line x1="4.22" y1="19.78" x2="5.64" y2="18.36"/><line x1="18.36" y1="5.64" x2="19.78" y2="4.22"/></svg>
           <span class="theme-switch__text">Light</span>
         </button>
         <div class="theme-switch__thumb" aria-hidden="true"></div>
       </div>
+
       <a href="https://github.com/Subhadipgiri123" target="_blank" rel="noopener noreferrer" class="navbar__btn navbar__btn--github" aria-label="GitHub Profile">
         <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 00-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0020 4.77 5.07 5.07 0 0019.91 1S18.73.65 16 2.48a13.38 13.38 0 00-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 005 4.77a5.44 5.44 0 00-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 009 18.13V22"/></svg>
         <span>GitHub</span>
@@ -93,154 +103,152 @@
           <span class="hamburger__line hamburger__line--1"></span>
           <span class="hamburger__line hamburger__line--2"></span>
         </div>
-        <span class="hamburger__glow"></span>
       </button>
     </div>
   </div>
 </nav>
 
-<!-- Cybernetic Glassmorphic Mobile Drawer -->
-<div id="mobile-menu" class="navbar__mobile" role="dialog" aria-label="Mobile navigation" aria-hidden="true" hidden>
+<!-- MOBILE DRAWER -->
+<div id="mobile-menu" class="navbar__mobile" role="dialog" aria-modal="true" aria-label="Mobile navigation" aria-hidden="true" hidden>
   <div class="mobile-menu__inner">
-      <div class="mobile-menu__top">
-        <div class="mobile-menu__status">
-          <span class="availability-dot"></span>
-          <span class="mobile-menu__status-text">Available for Opportunities</span>
-        </div>
-        <div class="theme-switch theme-switch--mobile" role="group" aria-label="Mobile Theme Selector">
-          <button class="theme-switch__option theme-switch__option--dark" data-theme-set="dark" aria-label="Dark Mode">
-            <svg class="theme-switch__icon" width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/></svg>
-            <span>Dark</span>
-          </button>
-          <button class="theme-switch__option theme-switch__option--light" data-theme-set="light" aria-label="Light Mode">
-            <svg class="theme-switch__icon" width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="5"/><line x1="12" y1="1" x2="12" y2="3"/><line x1="12" y1="21" x2="12" y2="23"/><line x1="4.22" y1="4.22" x2="5.64" y2="5.64"/><line x1="18.36" y1="18.36" x2="19.78" y2="19.78"/><line x1="1" y1="12" x2="3" y2="12"/><line x1="21" y1="12" x2="23" y2="12"/><line x1="4.22" y1="19.78" x2="5.64" y2="18.36"/><line x1="18.36" y1="5.64" x2="19.78" y2="4.22"/></svg>
-            <span>Light</span>
-          </button>
-          <div class="theme-switch__thumb" aria-hidden="true"></div>
-        </div>
+    <div class="mobile-menu__top">
+      <div class="mobile-menu__status">
+        <span class="availability-dot"></span>
+        <span class="mobile-menu__status-text">Available for Opportunities</span>
       </div>
+      <div class="theme-switch theme-switch--mobile" role="group" aria-label="Mobile Theme Selector">
+        <button class="theme-switch__option theme-switch__option--dark" data-theme-set="dark" aria-label="Dark Mode">
+          <svg class="theme-switch__icon" width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/></svg>
+          <span>Dark</span>
+        </button>
+        <button class="theme-switch__option theme-switch__option--light" data-theme-set="light" aria-label="Light Mode">
+          <svg class="theme-switch__icon" width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="12" cy="12" r="5"/><line x1="12" y1="1" x2="12" y2="3"/><line x1="12" y1="21" x2="12" y2="23"/><line x1="4.22" y1="4.22" x2="5.64" y2="5.64"/><line x1="18.36" y1="18.36" x2="19.78" y2="19.78"/><line x1="1" y1="12" x2="3" y2="12"/><line x1="21" y1="12" x2="23" y2="12"/><line x1="4.22" y1="19.78" x2="5.64" y2="18.36"/><line x1="18.36" y1="5.64" x2="19.78" y2="4.22"/></svg>
+          <span>Light</span>
+        </button>
+        <div class="theme-switch__thumb" aria-hidden="true"></div>
+      </div>
+    </div>
 
-      <ul class="mobile-menu__links" role="list">
-        <li style="--i:1;">
-          <a href="#hero" class="mobile-menu__link" data-nav-mobile>
-            <div class="mobile-menu__link-left">
-              <span class="mobile-menu__num">01</span>
-              <div class="mobile-menu__text-wrap">
-                <span class="mobile-menu__title">Home</span>
-                <span class="mobile-menu__sub">Introduction &amp; Overview</span>
-              </div>
+    <ul class="mobile-menu__links" role="list">
+      <li style="--i:1;">
+        <a href="#hero" class="mobile-menu__link" data-nav-mobile>
+          <div class="mobile-menu__link-left">
+            <span class="mobile-menu__num">01</span>
+            <div class="mobile-menu__text-wrap">
+              <span class="mobile-menu__title">Home</span>
+              <span class="mobile-menu__sub">Introduction &amp; Overview</span>
             </div>
-            <span class="mobile-menu__arrow">&rarr;</span>
-          </a>
-        </li>
-        <li style="--i:2;">
-          <a href="#projects" class="mobile-menu__link" data-nav-mobile>
-            <div class="mobile-menu__link-left">
-              <span class="mobile-menu__num">02</span>
-              <div class="mobile-menu__text-wrap">
-                <span class="mobile-menu__title">Projects</span>
-                <span class="mobile-menu__sub">LifeCart, Hospital &amp; Platforms</span>
-              </div>
-            </div>
-            <span class="mobile-menu__arrow">&rarr;</span>
-          </a>
-        </li>
-        <li style="--i:3;">
-          <a href="#skills" class="mobile-menu__link" data-nav-mobile>
-            <div class="mobile-menu__link-left">
-              <span class="mobile-menu__num">03</span>
-              <div class="mobile-menu__text-wrap">
-                <span class="mobile-menu__title">Skills</span>
-                <span class="mobile-menu__sub">PHP, Laravel, MySQL, Frontend</span>
-              </div>
-            </div>
-            <span class="mobile-menu__arrow">&rarr;</span>
-          </a>
-        </li>
-        <li style="--i:4;">
-          <a href="#process" class="mobile-menu__link" data-nav-mobile>
-            <div class="mobile-menu__link-left">
-              <span class="mobile-menu__num">04</span>
-              <div class="mobile-menu__text-wrap">
-                <span class="mobile-menu__title">Approach</span>
-                <span class="mobile-menu__sub">Architecture &amp; Clean Code</span>
-              </div>
-            </div>
-            <span class="mobile-menu__arrow">&rarr;</span>
-          </a>
-        </li>
-        <li style="--i:5;">
-          <a href="#experience" class="mobile-menu__link" data-nav-mobile>
-            <div class="mobile-menu__link-left">
-              <span class="mobile-menu__num">05</span>
-              <div class="mobile-menu__text-wrap">
-                <span class="mobile-menu__title">Education &amp; Exp</span>
-                <span class="mobile-menu__sub">BCA &bull; 8.01 SGPA &bull; MAKAUT</span>
-              </div>
-            </div>
-            <span class="mobile-menu__arrow">&rarr;</span>
-          </a>
-        </li>
-        <li style="--i:6;">
-          <a href="#about" class="mobile-menu__link" data-nav-mobile>
-            <div class="mobile-menu__link-left">
-              <span class="mobile-menu__num">06</span>
-              <div class="mobile-menu__text-wrap">
-                <span class="mobile-menu__title">About</span>
-                <span class="mobile-menu__sub">Philosophy &amp; Background</span>
-              </div>
-            </div>
-            <span class="mobile-menu__arrow">&rarr;</span>
-          </a>
-        </li>
-        <li style="--i:7;">
-          <a href="#contact" class="mobile-menu__link" data-nav-mobile>
-            <div class="mobile-menu__link-left">
-              <span class="mobile-menu__num">07</span>
-              <div class="mobile-menu__text-wrap">
-                <span class="mobile-menu__title">Contact</span>
-                <span class="mobile-menu__sub">Let's Discuss Opportunities</span>
-              </div>
-            </div>
-            <span class="mobile-menu__arrow">&rarr;</span>
-          </a>
-        </li>
-        <li style="--i:8;" class="mobile-menu__item--cv">
-          <a href="Subhadip_Giri_CV.pdf" target="_blank" rel="noopener noreferrer" class="mobile-menu__link mobile-menu__link--cv" data-nav-mobile>
-            <div class="mobile-menu__link-left">
-              <span class="mobile-menu__num mobile-menu__num--cv">&#8600;</span>
-              <div class="mobile-menu__text-wrap">
-                <span class="mobile-menu__title">View CV (PDF)</span>
-                <span class="mobile-menu__sub">Interactive Curriculum Vitae</span>
-              </div>
-            </div>
-            <span class="mobile-menu__cv-tag">2026 EDITION</span>
-          </a>
-        </li>
-      </ul>
-
-      <div class="mobile-menu__bottom">
-        <div class="mobile-menu__socials">
-          <a href="https://github.com/Subhadipgiri123" target="_blank" rel="noopener noreferrer" class="mobile-menu__social-pill" aria-label="GitHub">
-            <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 00-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0020 4.77 5.07 5.07 0 0019.91 1S18.73.65 16 2.48a13.38 13.38 0 00-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 005 4.77a5.44 5.44 0 00-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 009 18.13V22"/></svg>
-            <span>GitHub</span>
-          </a>
-          <a href="https://www.linkedin.com/in/subhadip-giri-7132bb363/" target="_blank" rel="noopener noreferrer" class="mobile-menu__social-pill" aria-label="LinkedIn">
-            <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"/><rect x="2" y="9" width="4" height="12"/><circle cx="4" cy="4" r="2"/></svg>
-            <span>LinkedIn</span>
-          </a>
-          <a href="mailto:subhadipgiri12345@gmail.com" class="mobile-menu__social-pill" aria-label="Email">
-            <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>
-            <span>Email</span>
-          </a>
-        </div>
-        <a href="#contact" class="mobile-menu__cta btn btn--lg" data-nav-mobile>
-          <span>Let's Talk &bull; Get in Touch</span>
-          <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+          </div>
+          <span class="mobile-menu__arrow">&rarr;</span>
         </a>
-        <div class="mobile-menu__meta">
-          <span>subhadipgiri12345@gmail.com</span> &bull; <span>Contai, WB</span>
-        </div>
+      </li>
+      <li style="--i:2;">
+        <a href="#lifecart" class="mobile-menu__link mobile-menu__link--featured" data-nav-mobile>
+          <div class="mobile-menu__link-left">
+            <span class="mobile-menu__num">02</span>
+            <div class="mobile-menu__text-wrap">
+              <span class="mobile-menu__title">LifeCart Flagship</span>
+              <span class="mobile-menu__sub">Live AI Goal-Based Commerce</span>
+            </div>
+          </div>
+          <span class="mobile-menu__live-tag">LIVE</span>
+        </a>
+      </li>
+      <li style="--i:3;">
+        <a href="#projects" class="mobile-menu__link" data-nav-mobile>
+          <div class="mobile-menu__link-left">
+            <span class="mobile-menu__num">03</span>
+            <div class="mobile-menu__text-wrap">
+              <span class="mobile-menu__title">All Projects</span>
+              <span class="mobile-menu__sub">LifeCart, Hospital, Campus &amp; Blinkit</span>
+            </div>
+          </div>
+          <span class="mobile-menu__arrow">&rarr;</span>
+        </a>
+      </li>
+      <li style="--i:4;">
+        <a href="#skills" class="mobile-menu__link" data-nav-mobile>
+          <div class="mobile-menu__link-left">
+            <span class="mobile-menu__num">04</span>
+            <div class="mobile-menu__text-wrap">
+              <span class="mobile-menu__title">Skills &amp; Stack</span>
+              <span class="mobile-menu__sub">Laravel, PHP, MySQL, Tailwind</span>
+            </div>
+          </div>
+          <span class="mobile-menu__arrow">&rarr;</span>
+        </a>
+      </li>
+      <li style="--i:5;">
+        <a href="#process" class="mobile-menu__link" data-nav-mobile>
+          <div class="mobile-menu__link-left">
+            <span class="mobile-menu__num">05</span>
+            <div class="mobile-menu__text-wrap">
+              <span class="mobile-menu__title">Approach</span>
+              <span class="mobile-menu__sub">Architecture &amp; Clean Code</span>
+            </div>
+          </div>
+          <span class="mobile-menu__arrow">&rarr;</span>
+        </a>
+      </li>
+      <li style="--i:6;">
+        <a href="#experience" class="mobile-menu__link" data-nav-mobile>
+          <div class="mobile-menu__link-left">
+            <span class="mobile-menu__num">06</span>
+            <div class="mobile-menu__text-wrap">
+              <span class="mobile-menu__title">Education &amp; Exp</span>
+              <span class="mobile-menu__sub">BCA &bull; 8.01 SGPA &bull; MAKAUT</span>
+            </div>
+          </div>
+          <span class="mobile-menu__arrow">&rarr;</span>
+        </a>
+      </li>
+      <li style="--i:7;">
+        <a href="#about" class="mobile-menu__link" data-nav-mobile>
+          <div class="mobile-menu__link-left">
+            <span class="mobile-menu__num">07</span>
+            <div class="mobile-menu__text-wrap">
+              <span class="mobile-menu__title">About</span>
+              <span class="mobile-menu__sub">Philosophy &amp; Background</span>
+            </div>
+          </div>
+          <span class="mobile-menu__arrow">&rarr;</span>
+        </a>
+      </li>
+      <li style="--i:8;" class="mobile-menu__item--cv">
+        <a href="Subhadip_Giri_CV.pdf" target="_blank" rel="noopener noreferrer" class="mobile-menu__link mobile-menu__link--cv" data-nav-mobile>
+          <div class="mobile-menu__link-left">
+            <span class="mobile-menu__num mobile-menu__num--cv">&#8600;</span>
+            <div class="mobile-menu__text-wrap">
+              <span class="mobile-menu__title">View CV (PDF)</span>
+              <span class="mobile-menu__sub">Interactive Curriculum Vitae</span>
+            </div>
+          </div>
+          <span class="mobile-menu__cv-tag">2026 EDITION</span>
+        </a>
+      </li>
+    </ul>
+
+    <div class="mobile-menu__bottom">
+      <div class="mobile-menu__socials">
+        <a href="https://github.com/Subhadipgiri123" target="_blank" rel="noopener noreferrer" class="mobile-menu__social-pill" aria-label="GitHub">
+          <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 00-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0020 4.77 5.07 5.07 0 0019.91 1S18.73.65 16 2.48a13.38 13.38 0 00-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 005 4.77a5.44 5.44 0 00-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 009 18.13V22"/></svg>
+          <span>GitHub</span>
+        </a>
+        <a href="https://www.linkedin.com/in/subhadip-giri-7132bb363/" target="_blank" rel="noopener noreferrer" class="mobile-menu__social-pill" aria-label="LinkedIn">
+          <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"/><rect x="2" y="9" width="4" height="12"/><circle cx="4" cy="4" r="2"/></svg>
+          <span>LinkedIn</span>
+        </a>
+        <a href="mailto:subhadipgiri12345@gmail.com" class="mobile-menu__social-pill" aria-label="Email">
+          <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>
+          <span>Email</span>
+        </a>
+      </div>
+      <a href="#contact" class="mobile-menu__cta btn btn--lg" data-nav-mobile>
+        <span>Let's Talk &bull; Get in Touch</span>
+        <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" aria-hidden="true"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+      </a>
+      <div class="mobile-menu__meta">
+        <span>subhadipgiri12345@gmail.com</span> &bull; <span>Contai, WB</span>
       </div>
     </div>
   </div>
@@ -250,39 +258,35 @@
 
 <!-- ===================== 01 HERO ===================== -->
 <section id="hero" class="section section--hero" data-section="hero" aria-label="Introduction">
-  <!-- Dynamic Ambient Glow Backdrops -->
+  <div class="hero__grid-bg" aria-hidden="true"></div>
+  <div class="hero__aurora" aria-hidden="true"></div>
   <div class="hero__glow-orb hero__glow-orb--1" aria-hidden="true"></div>
   <div class="hero__glow-orb hero__glow-orb--2" aria-hidden="true"></div>
 
   <div class="hero__inner">
     <div class="hero__text">
-      <!-- Status & Availability Pill -->
       <div class="hero__status-badge reveal-item" data-reveal-delay="0">
         <span class="availability-dot"></span>
-        <span class="hero__status-text">Available for Opportunities &bull; 2026</span>
+        <span class="hero__status-text">Available for Software Roles &bull; 2026</span>
       </div>
 
-      <!-- Eyebrow Tagline -->
-      <p class="hero__eyebrow reveal-item" data-reveal-delay="100">
-        BCA STUDENT &bull; FULL-STACK DEVELOPER &bull; LARAVEL &amp; PHP
+      <p class="hero__eyebrow reveal-item" data-reveal-delay="80">
+        BCA SCHOLAR &bull; FULL-STACK ARCHITECT &bull; <span id="hero-typed-role" class="hero__typed">LARAVEL &amp; PHP</span>
       </p>
 
-      <!-- Headline -->
-      <h1 class="hero__headline reveal-item" data-reveal-delay="200">
-        HI, I'M <span class="hero__name-highlight">SUBHADIP GIRI.</span><br />
-        <span class="hero__headline-sub">I BUILD SCALABLE WEB APPLICATIONS.</span>
+      <h1 class="hero__headline reveal-item" data-reveal-delay="160">
+        HI, I'M <span class="hero__name-highlight">SUBHADIP GIRI.</span>
+        <span class="hero__headline-sub">I ENGINEER SCALABLE WEB PLATFORMS.</span>
       </h1>
 
-      <!-- Description -->
-      <p class="hero__description reveal-item" data-reveal-delay="300">
-        Passionate BCA student and software developer with solid skills in PHP, Laravel, MySQL, and modern web architectures. Dedicated to crafting resilient, user-focused digital systems with high performance and clean code.
+      <p class="hero__description reveal-item" data-reveal-delay="240">
+        Full-stack developer specializing in <strong>PHP, Laravel, MySQL</strong>, and modern responsive architectures. Creator of <strong>LifeCart</strong>, an AI-powered goal-based smart commerce marketplace now live in production.
       </p>
 
-      <!-- Interactive CV Preview Badge -->
-      <div class="hero__cv-badge-wrap reveal-item" data-reveal-delay="380">
+      <div class="hero__cv-badge-wrap reveal-item" data-reveal-delay="310">
         <button class="hero__cv-badge" id="hero-cv-btn" aria-label="Open Subhadip Giri CV Preview Modal">
           <span class="hero__cv-badge-icon">
-            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14 2 14 8 20 8"/><line x1="16" y1="13" x2="8" y2="13"/><line x1="16" y1="17" x2="8" y2="17"/></svg>
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" aria-hidden="true"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14 2 14 8 20 8"/><line x1="16" y1="13" x2="8" y2="13"/><line x1="16" y1="17" x2="8" y2="17"/></svg>
           </span>
           <span class="hero__cv-badge-text">Interactive Curriculum Vitae</span>
           <span class="hero__cv-badge-tag">2026 EDITION</span>
@@ -290,76 +294,139 @@
         </button>
       </div>
 
-      <!-- Primary Action Buttons -->
-      <div class="hero__actions reveal-item" data-reveal-delay="460">
-        <a href="#projects" class="btn btn--primary btn--lg" data-magnetic>
+      <div class="hero__actions reveal-item" data-reveal-delay="380">
+        <a href="https://lifecart.infinityfreeapp.com/?i=1" target="_blank" rel="noopener noreferrer" class="btn btn--primary btn--lg" data-magnetic>
+          <span class="btn__live-dot" aria-hidden="true"></span>
+          <span>Launch LifeCart Live</span>
+          <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg>
+        </a>
+        <a href="#projects" class="btn btn--ghost btn--lg" data-magnetic>
           <span>Explore All Projects</span>
           <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
         </a>
-        <a href="#contact" class="btn btn--ghost btn--lg" data-magnetic>
-          <span>Contact Me</span>
-          <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>
-        </a>
       </div>
 
-      <!-- Tech Stack Badges -->
-      <div class="hero__tech-pills reveal-item" data-reveal-delay="540">
-        <span class="hero__tech-pill"><span class="tech-pill__dot"></span>PHP</span>
+      <div class="hero__tech-pills reveal-item" data-reveal-delay="450">
         <span class="hero__tech-pill"><span class="tech-pill__dot tech-pill__dot--accent"></span>Laravel</span>
+        <span class="hero__tech-pill"><span class="tech-pill__dot"></span>PHP 8</span>
         <span class="hero__tech-pill"><span class="tech-pill__dot tech-pill__dot--cyan"></span>MySQL</span>
-        <span class="hero__tech-pill"><span class="tech-pill__dot"></span>JavaScript</span>
-        <span class="hero__tech-pill"><span class="tech-pill__dot tech-pill__dot--warm"></span>REST APIs</span>
+        <span class="hero__tech-pill"><span class="tech-pill__dot tech-pill__dot--warm"></span>Tailwind &amp; Alpine.js</span>
+        <span class="hero__tech-pill"><span class="tech-pill__dot"></span>Gemini AI &amp; REST</span>
       </div>
     </div>
 
-    <!-- Right Visual Scene -->
-    <div class="hero__scene reveal-item" data-reveal-delay="600">
-      <div class="hero__visual-card">
-        <div class="hero__visual-card-inner">
-          <img src="images/boy_coding.jpg" alt="Subhadip Giri sitting on chair coding at multi-monitor desk setup" class="hero__image" />
-          <div class="hero__image-overlay"></div>
+    <!-- Interactive Hero Card: Visual / developer.json Switcher -->
+    <div class="hero__scene reveal-item" data-reveal-delay="360">
+      <div class="hero__visual-card" data-spotlight>
+        <div class="hero__mode-bar">
+          <span class="hero__mode-label">PORTFOLIO STUDIO</span>
+          <div class="hero__mode-switch" role="tablist" aria-label="Hero card view mode">
+            <button class="hero__mode-btn is-active" data-hero-view="visual" role="tab" aria-selected="true">Workspace</button>
+            <button class="hero__mode-btn" data-hero-view="code" role="tab" aria-selected="false">developer.json</button>
+          </div>
         </div>
 
-        <!-- Floating Badge Top: BCA & Full Stack -->
+        <div class="hero__visual-card-inner">
+          <!-- Mode 1: Visual Workstation -->
+          <div class="hero__view-pane is-active" id="hero-pane-visual">
+            <img src="images/boy_coding.jpg" alt="Subhadip Giri coding at a multi-monitor developer workstation" class="hero__image" fetchpriority="high" width="460" height="460" />
+            <div class="hero__image-overlay"></div>
+            <div class="hero__terminal-bar">
+              <div class="hero__terminal-dots" aria-hidden="true">
+                <span></span><span></span><span></span>
+              </div>
+              <span class="hero__terminal-cmd">php artisan serve --env=production</span>
+              <span class="hero__terminal-status">200 OK</span>
+            </div>
+          </div>
+
+          <!-- Mode 2: Interactive Live Code Spec -->
+          <div class="hero__view-pane hero__code-pane" id="hero-pane-code" aria-hidden="true">
+            <div class="code-pane__header">
+              <span class="code-pane__file">subhadip.config.json</span>
+              <span class="code-pane__badge">VERIFIED 2026</span>
+            </div>
+            <pre class="code-pane__pre"><code><span class="tok-punc">{</span>
+  <span class="tok-key">"developer"</span>: <span class="tok-str">"Subhadip Giri"</span>,
+  <span class="tok-key">"degree"</span>: <span class="tok-str">"BCA (MAKAUT) • 8.01 SGPA"</span>,
+  <span class="tok-key">"location"</span>: <span class="tok-str">"Contai, West Bengal, IN"</span>,
+  <span class="tok-key">"coreStack"</span>: [
+    <span class="tok-str">"Laravel"</span>, <span class="tok-str">"PHP 8"</span>, <span class="tok-str">"MySQL"</span>,
+    <span class="tok-str">"Tailwind CSS"</span>, <span class="tok-str">"Alpine.js"</span>
+  ],
+  <span class="tok-key">"flagshipLive"</span>: <span class="tok-str">"LifeCart AI Commerce"</span>,
+  <span class="tok-key">"deployedApps"</span>: <span class="tok-num">4</span>,
+  <span class="tok-key">"openToOpportunities"</span>: <span class="tok-bool">true</span>
+<span class="tok-punc">}</span></code></pre>
+            <div class="code-pane__actions">
+              <a href="https://lifecart.infinityfreeapp.com/?i=1" target="_blank" rel="noopener noreferrer" class="code-pane__btn">Inspect LifeCart &nearr;</a>
+              <button class="code-pane__btn code-pane__btn--copy" data-copy="subhadipgiri12345@gmail.com">Copy Email</button>
+            </div>
+          </div>
+        </div>
+
         <div class="hero__floating-badge hero__floating-badge--top">
           <span class="hero__floating-badge-dot"></span>
           <div class="hero__floating-badge-content">
-            <span class="hero__floating-badge-title">BCA Student &bull; MAKAUT</span>
-            <span class="hero__floating-badge-sub">Full-Stack Development</span>
+            <span class="hero__floating-badge-title">LifeCart Flagship &bull; Live</span>
+            <span class="hero__floating-badge-sub">AI Goal Commerce Engine</span>
           </div>
         </div>
 
-        <!-- Floating Badge Bottom: Tech Stack -->
         <div class="hero__floating-badge hero__floating-badge--bottom">
           <span class="hero__floating-badge-dot hero__floating-badge-dot--cyan"></span>
           <div class="hero__floating-badge-content">
-            <span class="hero__floating-badge-title">Backend Architecture</span>
-            <span class="hero__floating-badge-sub">Laravel &bull; PHP &bull; MySQL</span>
+            <span class="hero__floating-badge-title">4 Live Web Platforms</span>
+            <span class="hero__floating-badge-sub">BCA &bull; 8.01 Avg SGPA</span>
           </div>
-        </div>
-
-        <!-- Interactive Tech Corner Tag -->
-        <div class="hero__tech-tag" aria-hidden="true">
-          <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="16 18 22 12 16 6"/><polyline points="8 6 2 12 8 18"/></svg>
-          <span>BUILDING SCALABLE WEB APPS</span>
         </div>
       </div>
     </div>
   </div>
 
-  <!-- Scroll Down Hint -->
-  <a href="#stats" class="hero__scroll-hint reveal-item" data-reveal-delay="750" aria-label="Scroll to stats">
+  <a href="#stats" class="hero__scroll-hint reveal-item" data-reveal-delay="550" aria-label="Scroll to stats">
     <span>Scroll to Explore</span>
     <div class="scroll-line"></div>
   </a>
 </section>
 
+<!-- ===================== TECH MARQUEE RIBBON ===================== -->
+<div class="tech-marquee" aria-label="Core technologies">
+  <div class="tech-marquee__track">
+    <div class="tech-marquee__group">
+      <span class="marquee-item"><span class="marquee-dot"></span>Laravel</span>
+      <span class="marquee-item"><span class="marquee-dot marquee-dot--cyan"></span>PHP 8</span>
+      <span class="marquee-item"><span class="marquee-dot marquee-dot--warm"></span>MySQL &amp; DBMS</span>
+      <span class="marquee-item"><span class="marquee-dot"></span>Tailwind CSS</span>
+      <span class="marquee-item"><span class="marquee-dot marquee-dot--cyan"></span>Alpine.js</span>
+      <span class="marquee-item"><span class="marquee-dot marquee-dot--orange"></span>Gemini AI</span>
+      <span class="marquee-item"><span class="marquee-dot"></span>Razorpay API</span>
+      <span class="marquee-item"><span class="marquee-dot marquee-dot--cyan"></span>JavaScript ES6+</span>
+      <span class="marquee-item"><span class="marquee-dot marquee-dot--warm"></span>Bootstrap 5</span>
+      <span class="marquee-item"><span class="marquee-dot"></span>DSA &amp; OOP</span>
+      <span class="marquee-item"><span class="marquee-dot marquee-dot--cyan"></span>Git &amp; GitHub</span>
+    </div>
+    <div class="tech-marquee__group" aria-hidden="true">
+      <span class="marquee-item"><span class="marquee-dot"></span>Laravel</span>
+      <span class="marquee-item"><span class="marquee-dot marquee-dot--cyan"></span>PHP 8</span>
+      <span class="marquee-item"><span class="marquee-dot marquee-dot--warm"></span>MySQL &amp; DBMS</span>
+      <span class="marquee-item"><span class="marquee-dot"></span>Tailwind CSS</span>
+      <span class="marquee-item"><span class="marquee-dot marquee-dot--cyan"></span>Alpine.js</span>
+      <span class="marquee-item"><span class="marquee-dot marquee-dot--orange"></span>Gemini AI</span>
+      <span class="marquee-item"><span class="marquee-dot"></span>Razorpay API</span>
+      <span class="marquee-item"><span class="marquee-dot marquee-dot--cyan"></span>JavaScript ES6+</span>
+      <span class="marquee-item"><span class="marquee-dot marquee-dot--warm"></span>Bootstrap 5</span>
+      <span class="marquee-item"><span class="marquee-dot"></span>DSA &amp; OOP</span>
+      <span class="marquee-item"><span class="marquee-dot marquee-dot--cyan"></span>Git &amp; GitHub</span>
+    </div>
+  </div>
+</div>
+
 <!-- ===================== 02 STATS ===================== -->
 <section id="stats" class="section section--stats" data-section="stats" aria-label="Key statistics">
   <div class="container">
     <div class="stats__grid">
-      <!-- Item 1: Real Projects -->
-      <div class="stat-card" data-reveal data-reveal-delay="0">
+      <div class="stat-card" data-reveal data-reveal-delay="0" data-spotlight>
         <div class="stat-card__top">
           <span class="stat-card__tag">PRODUCTION</span>
           <div class="stat-card__icon" aria-hidden="true">
@@ -367,17 +434,16 @@
           </div>
         </div>
         <div class="stat-card__number-wrap">
-          <span class="stat-card__number">04</span><span class="stat-card__plus">+</span>
+          <span class="stat-card__number" data-count-to="4" data-count-pad="2">04</span><span class="stat-card__plus">+</span>
         </div>
-        <div class="stat-card__label">Real Projects</div>
-        <div class="stat-card__sub">Hospital, Marketplace, Clone &amp; Platform</div>
+        <div class="stat-card__label">Live Web Systems</div>
+        <div class="stat-card__sub">LifeCart, Sunrise HMS, Campus Exchange &amp; Blinkit UI</div>
         <div class="stat-card__footer">
-          <span class="stat-card__pill"><span class="stat-card__dot"></span>Live &amp; Deployed</span>
+          <span class="stat-card__pill"><span class="stat-card__dot"></span>100% Deployed Online</span>
         </div>
       </div>
 
-      <!-- Item 2: Average SGPA in BCA -->
-      <div class="stat-card" data-reveal data-reveal-delay="100">
+      <div class="stat-card" data-reveal data-reveal-delay="80" data-spotlight>
         <div class="stat-card__top">
           <span class="stat-card__tag stat-card__tag--cyan">ACADEMIC EXCELLENCE</span>
           <div class="stat-card__icon stat-card__icon--cyan" aria-hidden="true">
@@ -385,17 +451,16 @@
           </div>
         </div>
         <div class="stat-card__number-wrap">
-          <span class="stat-card__number">8.01</span>
+          <span class="stat-card__number" data-count-decimal="8.01">8.01</span>
         </div>
         <div class="stat-card__label">Average SGPA in BCA</div>
-        <div class="stat-card__sub">Consistent 8.32, 7.82, 7.76, 8.13</div>
+        <div class="stat-card__sub">Sem 1&ndash;4: 8.32, 7.82, 7.76, 8.13</div>
         <div class="stat-card__footer">
           <span class="stat-card__pill stat-card__pill--cyan"><span class="stat-card__dot stat-card__dot--cyan"></span>MAKAUT Affiliated</span>
         </div>
       </div>
 
-      <!-- Item 3: Hackathon Contributor -->
-      <div class="stat-card" data-reveal data-reveal-delay="200">
+      <div class="stat-card" data-reveal data-reveal-delay="160" data-spotlight>
         <div class="stat-card__top">
           <span class="stat-card__tag stat-card__tag--warm">INNOVATION</span>
           <div class="stat-card__icon stat-card__icon--warm" aria-hidden="true">
@@ -403,17 +468,16 @@
           </div>
         </div>
         <div class="stat-card__number-wrap">
-          <span class="stat-card__number">2026</span>
+          <span class="stat-card__number" data-count-to="2026">2026</span>
         </div>
         <div class="stat-card__label">Hackathon Contributor</div>
-        <div class="stat-card__sub">Team Future Minds &bull; Campus Exchange</div>
+        <div class="stat-card__sub">Team Future Minds &bull; 10h Campus Exchange Sprint</div>
         <div class="stat-card__footer">
-          <span class="stat-card__pill stat-card__pill--warm"><span class="stat-card__dot stat-card__dot--warm"></span>Collaborative Build</span>
+          <span class="stat-card__pill stat-card__pill--warm"><span class="stat-card__dot stat-card__dot--warm"></span>Rapid Full-Stack Build</span>
         </div>
       </div>
 
-      <!-- Item 4: PHP & Laravel -->
-      <div class="stat-card" data-reveal data-reveal-delay="300">
+      <div class="stat-card" data-reveal data-reveal-delay="240" data-spotlight>
         <div class="stat-card__top">
           <span class="stat-card__tag stat-card__tag--accent">STACK MASTERY</span>
           <div class="stat-card__icon stat-card__icon--accent" aria-hidden="true">
@@ -421,70 +485,295 @@
           </div>
         </div>
         <div class="stat-card__number-wrap">
-          <span class="stat-card__number stat-card__number--text">PHP &amp; Laravel</span>
+          <span class="stat-card__number stat-card__number--text">Laravel &amp; PHP</span>
         </div>
         <div class="stat-card__label">Core Specialization</div>
-        <div class="stat-card__sub">MySQL &bull; DSA &bull; REST &bull; Full-Stack</div>
+        <div class="stat-card__sub">MySQL &bull; Tailwind &bull; Alpine.js &bull; Gemini AI</div>
         <div class="stat-card__footer">
-          <span class="stat-card__pill stat-card__pill--accent"><span class="stat-card__dot stat-card__dot--accent"></span>Enterprise Ready</span>
+          <span class="stat-card__pill stat-card__pill--accent"><span class="stat-card__dot stat-card__dot--accent"></span>Production Ready</span>
         </div>
       </div>
     </div>
   </div>
 </section>
-<!-- ===================== 03 ALL SELECTED PROJECTS ===================== -->
+
+<!-- ===================== 03 LIFECART FLAGSHIP SPOTLIGHT ===================== -->
+<section id="lifecart" class="section section--lifecart" data-section="lifecart" aria-label="LifeCart Flagship Case Study">
+  <div class="container">
+    <div class="lifecart__header" data-reveal>
+      <div class="lifecart__eyebrow-row">
+        <span class="section-label">FLAGSHIP LIVE PRODUCT</span>
+        <span class="lifecart__live-pill">
+          <span class="status-pill status-pill--pulse"></span>
+          LIVE IN PRODUCTION
+        </span>
+      </div>
+      <h2 class="section-title">
+        LifeCart &mdash; <span class="text--gradient">AI-Powered Goal Commerce</span>
+      </h2>
+      <p class="lifecart__subtitle">
+        "Tell us your goal. We build the whole solution." &mdash; Transforming fragmented online shopping into verified, budget-aware product bundles with doorstep installation.
+      </p>
+    </div>
+
+    <div class="lifecart__split">
+      <div class="lifecart__info" data-reveal>
+        <div class="lifecycle__comparison">
+          <div class="comparison-col">
+            <div class="comparison-col__label">Traditional E-Commerce</div>
+            <div class="comparison-flow">
+              <div class="flow-step">Search 15+ tabs manually</div>
+              <div class="flow-arrow">&darr;</div>
+              <div class="flow-step">Guess part compatibility &amp; budget</div>
+              <div class="flow-arrow">&darr;</div>
+              <div class="flow-step">Hunt separate installers</div>
+            </div>
+          </div>
+          <div class="comparison-divider">VS</div>
+          <div class="comparison-col">
+            <div class="comparison-col__label">LifeCart Goal Engine</div>
+            <div class="comparison-flow">
+              <div class="flow-step flow-step--accent">Describe goal &amp; target budget</div>
+              <div class="flow-arrow">&darr;</div>
+              <div class="flow-step flow-step--accent">AI-verified multi-seller bundle</div>
+              <div class="flow-arrow">&darr;</div>
+              <div class="flow-step flow-step--accent">Split orders + doorstep setup</div>
+            </div>
+          </div>
+        </div>
+
+        <div class="lifecart__details">
+          <div class="detail-block">
+            <h3 class="detail-block__title">End-to-End Multi-Role Architecture</h3>
+            <p class="detail-block__text">
+              Built with <strong>Laravel</strong> and <strong>MySQL</strong>, LifeCart orchestrates four dedicated portals &mdash; <strong>Customer Goal Planner</strong>, <strong>Seller Studio</strong>, <strong>Service Provider Portal</strong>, and <strong>Admin Control</strong> &mdash; supporting 21+ sellers, semantic search, Gemini AI concierge, Razorpay/UPI/COD payments, and 7-day warranty &amp; return tracking.
+            </p>
+          </div>
+
+          <div class="lifecart__highlights">
+            <div class="highlight-pill">
+              <span class="highlight-pill__dot"></span>
+              Gemini AI Concierge &amp; Semantic Search
+            </div>
+            <div class="highlight-pill">
+              <span class="highlight-pill__dot highlight-pill__dot--cyan"></span>
+              Budget, Balanced &amp; Premium Tiers
+            </div>
+            <div class="highlight-pill">
+              <span class="highlight-pill__dot highlight-pill__dot--warm"></span>
+              Razorpay &bull; UPI &bull; Cash on Delivery
+            </div>
+            <div class="highlight-pill">
+              <span class="highlight-pill__dot"></span>
+              Doorstep Installation Booking
+            </div>
+          </div>
+
+          <div class="tech-stack">
+            <span class="tech-chip">Laravel</span>
+            <span class="tech-chip">PHP</span>
+            <span class="tech-chip">MySQL</span>
+            <span class="tech-chip">Tailwind CSS</span>
+            <span class="tech-chip">Alpine.js</span>
+            <span class="tech-chip">Gemini AI</span>
+            <span class="tech-chip">Razorpay</span>
+          </div>
+
+          <div class="lifecart__cta-row">
+            <a href="https://lifecart.infinityfreeapp.com/?i=1" target="_blank" rel="noopener noreferrer" class="btn btn--primary btn--lg" data-magnetic>
+              <span class="btn__live-dot" aria-hidden="true"></span>
+              <span>Visit Live LifeCart App</span>
+              <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg>
+            </a>
+            <button class="btn btn--ghost btn--lg" data-open-project="lifecart">
+              <span>View Architecture Specs</span>
+            </button>
+          </div>
+        </div>
+      </div>
+
+      <!-- Interactive Browser Simulator -->
+      <div class="lifecart__mockup" data-reveal data-reveal-delay="120">
+        <div class="browser-frame" data-spotlight>
+          <div class="browser-frame__bar">
+            <div class="browser-frame__dots" aria-hidden="true">
+              <span></span><span></span><span></span>
+            </div>
+            <a href="https://lifecart.infinityfreeapp.com/?i=1" target="_blank" rel="noopener noreferrer" class="browser-frame__url" title="Open LifeCart in new tab">
+              <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="3" y="11" width="18" height="11" rx="2" ry="2"/><path d="M7 11V7a5 5 0 0 1 10 0v4"/></svg>
+              <span>lifecart.infinityfreeapp.com</span>
+            </a>
+            <span class="browser-frame__badge">INTERACTIVE PREVIEW</span>
+          </div>
+
+          <div class="browser-frame__body">
+            <div class="sim-goals" role="tablist" aria-label="Choose a LifeCart goal preset">
+              <button class="sim-goal-btn is-active" data-goal="gaming" role="tab" aria-selected="true">Gaming Setup</button>
+              <button class="sim-goal-btn" data-goal="creator" role="tab" aria-selected="false">Creator Studio</button>
+              <button class="sim-goal-btn" data-goal="office" role="tab" aria-selected="false">Home Office</button>
+            </div>
+
+            <div class="mockup-card">
+              <div class="mockup-card__header">
+                <span class="mockup-badge">GOAL PROMPT</span>
+                <span class="mockup-status"><span class="status-dot"></span>Compatibility Engine Ready</span>
+              </div>
+              <div class="mockup-field">
+                <span class="mockup-label">User Goal</span>
+                <div class="mockup-value" id="sim-goal-prompt">"Build a gaming setup under &#8377;80,000"</div>
+              </div>
+              <div class="mockup-row">
+                <div class="mockup-field">
+                  <span class="mockup-label">Target Budget</span>
+                  <div class="mockup-value mockup-value--highlight" id="sim-budget">&#8377;80,000</div>
+                </div>
+                <div class="mockup-field">
+                  <span class="mockup-label">Verified Fit</span>
+                  <div class="mockup-value mockup-value--ok" id="sim-compat">VESA, Ports &amp; Power &#10003;</div>
+                </div>
+              </div>
+            </div>
+
+            <div class="mockup-card mockup-card--solution">
+              <div class="mockup-card__header">
+                <span class="mockup-badge mockup-badge--cyan" id="sim-tier-badge">BALANCED SETUP</span>
+                <div class="solution-match">
+                  <span class="match-score" id="sim-score">92</span>
+                  <span class="match-label">/ 100 Score</span>
+                </div>
+              </div>
+
+              <div class="solution-summary">
+                <div>
+                  <div class="solution-stat__num" id="sim-total">&#8377;72,400</div>
+                  <div class="solution-stat__label">Total Cost</div>
+                </div>
+                <div>
+                  <div class="solution-stat__num solution-stat__num--saved" id="sim-saved">&#8377;7,600</div>
+                  <div class="solution-stat__label">Budget Saved</div>
+                </div>
+                <div>
+                  <div class="solution-stat__num" id="sim-sellers">3 Sellers + 1 Pro</div>
+                  <div class="solution-stat__label">Split Fulfillment</div>
+                </div>
+              </div>
+
+              <div class="solution-items" id="sim-items">
+                <div class="solution-item">
+                  <span class="solution-item__dot"></span>
+                  <span>LG UltraGear 27" QHD 180Hz Monitor</span>
+                  <span class="solution-item__price">&#8377;22,499</span>
+                </div>
+                <div class="solution-item">
+                  <span class="solution-item__dot"></span>
+                  <span>Logitech Mechanical + Pro Gaming Peripherals</span>
+                  <span class="solution-item__price">&#8377;47,901</span>
+                </div>
+                <div class="solution-item">
+                  <span class="solution-item__dot solution-item__dot--cyan"></span>
+                  <span>Doorstep Desk &amp; Monitor Mount Setup</span>
+                  <span class="solution-item__price">&#8377;2,000</span>
+                </div>
+              </div>
+
+              <div class="solution-tiers" role="group" aria-label="Solution tier switcher">
+                <button class="tier-btn" data-tier="budget">Budget</button>
+                <button class="tier-btn tier-btn--active" data-tier="balanced">Balanced</button>
+                <button class="tier-btn" data-tier="premium">Premium</button>
+              </div>
+            </div>
+
+            <div class="sim-footer">
+              <div class="sim-timeline">
+                <span class="sim-step is-done">Ordered</span>
+                <span class="sim-step-line"></span>
+                <span class="sim-step is-done">Verified</span>
+                <span class="sim-step-line"></span>
+                <span class="sim-step is-active">Installation</span>
+                <span class="sim-step-line"></span>
+                <span class="sim-step">Warranty</span>
+              </div>
+              <a href="https://lifecart.infinityfreeapp.com/?i=1" target="_blank" rel="noopener noreferrer" class="sim-launch-link">
+                Try on Live Site &rarr;
+              </a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===================== 04 ALL SELECTED PROJECTS ===================== -->
 <section id="projects" class="section section--projects" data-section="projects" aria-label="Selected projects">
   <div class="container">
-    <div class="section-label" data-reveal>PORTFOLIO SHOWCASE</div>
-    <h2 class="section-title" data-reveal>Featured Projects &amp; Work</h2>
-    <p class="section-description" data-reveal>
-      A complete overview of the systems I've built &mdash; ranging from full-stack hospital management and hackathon marketplaces to my ongoing flagship e-commerce platform and frontend web apps.
-    </p>
+    <div class="projects__header">
+      <div>
+        <div class="section-label" data-reveal>PORTFOLIO SHOWCASE</div>
+        <h2 class="section-title" data-reveal>Featured Projects &amp; Live Builds</h2>
+        <p class="section-description" data-reveal>
+          Production-deployed web platforms spanning AI-powered goal commerce, hospital operations, hackathon marketplaces, and responsive quick-commerce interfaces.
+        </p>
+      </div>
+
+      <div class="projects__filters" role="tablist" aria-label="Filter projects by category" data-reveal>
+        <button class="filter-pill is-active" data-filter="all" role="tab" aria-selected="true">All Builds (4)</button>
+        <button class="filter-pill" data-filter="fullstack" role="tab" aria-selected="false">Full-Stack</button>
+        <button class="filter-pill" data-filter="hackathon" role="tab" aria-selected="false">Hackathon</button>
+        <button class="filter-pill" data-filter="frontend" role="tab" aria-selected="false">Frontend UI</button>
+      </div>
+    </div>
 
     <div class="projects__grid">
 
-      <!-- PROJECT 1: LIFECART (FLAGSHIP - IN PROCESS) -->
-      <article class="project-card project-card--featured" data-reveal data-tilt>
+      <!-- PROJECT 1: LIFECART -->
+      <article class="project-card project-card--featured" data-category="fullstack" data-reveal data-tilt data-spotlight>
         <div class="project-card__inner">
           <div class="project-card__visual">
-            <img src="images/project_lifecart.jpg" alt="LifeCart Goal-Based Smart Commerce Platform UI Mockup" class="project-card__img" loading="lazy" />
+            <img src="images/project_lifecart.jpg" alt="LifeCart AI-Powered Goal-Based Smart Commerce Platform UI" class="project-card__img" loading="lazy" />
             <div class="project-card__visual-overlay"></div>
             <div class="project-card__label-wrap">
-              <span class="project-card__category">Flagship Architecture</span>
-              <span class="project-card__timeline">Final-Year Project</span>
+              <span class="project-card__category">Flagship Platform</span>
+              <span class="project-card__timeline">2026 &bull; Live Production</span>
             </div>
           </div>
           <div class="project-card__content">
-            <div class="project-card__status project-card__status--in-progress">
-              <span class="status-pill status-pill--pulse"></span> In Process / Active Development
+            <div class="project-card__status project-card__status--live">
+              <span class="status-pill status-pill--pulse"></span> Live Deployed System
             </div>
             <h3 class="project-card__title">
-              LifeCart &mdash; Goal-Based Smart Commerce Platform
+              LifeCart &mdash; AI-Powered Goal-Based Smart Commerce
             </h3>
             <p class="project-card__desc">
-              An innovative goal-first e-commerce system that shifts online shopping from fragmented product searches to complete, ready-to-execute solutions. Features multi-role access (Customer, Seller, Service Provider, Admin), an intelligent budget/timeline planning engine, automatic order splitting across multiple sellers, synchronized service booking, and lifecycle post-purchase tracking.
+              India's goal-based smart e-commerce marketplace where users describe what they want to build and receive budget-aware, compatibility-verified product bundles plus doorstep installation. Engineered with multi-role portals (Customer, Seller Studio, Service Provider, Admin), Gemini AI Concierge, Semantic Search, Budget/Balanced/Premium solution tiers, Razorpay/UPI/COD checkout, and 7-day warranty &amp; return tracking.
             </p>
             <div class="project-card__tech">
               <span>Laravel</span>
               <span>PHP</span>
               <span>MySQL</span>
-              <span>JavaScript</span>
-              <span>Bootstrap</span>
-              <span>RESTful Architecture</span>
+              <span>Tailwind CSS</span>
+              <span>Alpine.js</span>
+              <span>Gemini AI</span>
+              <span>Razorpay</span>
             </div>
             <div class="project-card__meta">
               <span class="project-card__role">Role: Full-Stack Developer &amp; System Architect</span>
-              <span class="project-card__link" style="color: #f59e0b; background: rgba(245,158,11,0.08); border-color: rgba(245,158,11,0.25); pointer-events: none;">
-                <span class="status-pill status-pill--pulse" style="background:#f59e0b;"></span>
-                In Active Development
-              </span>
+              <div class="project-card__actions">
+                <button class="project-card__link" data-open-project="lifecart">
+                  Case Study
+                </button>
+                <a href="https://lifecart.infinityfreeapp.com/?i=1" target="_blank" rel="noopener noreferrer" class="project-card__link project-card__link--live" aria-label="Visit LifeCart live website">
+                  Live Site
+                  <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg>
+                </a>
+              </div>
             </div>
           </div>
         </div>
       </article>
 
-      <!-- PROJECT 2: SUNRISE HEALTH CENTER (LIVE PRODUCTION) -->
-      <article class="project-card" data-reveal data-reveal-delay="100" data-tilt>
+      <!-- PROJECT 2: SUNRISE HEALTH CENTER -->
+      <article class="project-card" data-category="fullstack" data-reveal data-reveal-delay="80" data-tilt data-spotlight>
         <div class="project-card__inner">
           <div class="project-card__visual">
             <img src="images/project_hospital.jpg" alt="Sunrise Health Center Hospital Management System UI Dashboard" class="project-card__img" loading="lazy" />
@@ -512,17 +801,20 @@
             </div>
             <div class="project-card__meta">
               <span class="project-card__role">Role: Full-Stack Developer</span>
-              <a href="https://sunrishhealthcenter.ifree.page/" target="_blank" rel="noopener noreferrer" class="project-card__link project-card__link--live" aria-label="Visit Sunrise Health Center live website">
-                Live Demo
-                <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg>
-              </a>
+              <div class="project-card__actions">
+                <button class="project-card__link" data-open-project="hospital">Details</button>
+                <a href="https://sunrishhealthcenter.ifree.page/" target="_blank" rel="noopener noreferrer" class="project-card__link project-card__link--live" aria-label="Visit Sunrise Health Center live website">
+                  Live Demo
+                  <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg>
+                </a>
+              </div>
             </div>
           </div>
         </div>
       </article>
 
-      <!-- PROJECT 3: CAMPUS EXCHANGE (HACKATHON 2026) -->
-      <article class="project-card" data-reveal data-reveal-delay="200" data-tilt>
+      <!-- PROJECT 3: CAMPUS EXCHANGE -->
+      <article class="project-card" data-category="hackathon fullstack" data-reveal data-reveal-delay="160" data-tilt data-spotlight>
         <div class="project-card__inner">
           <div class="project-card__visual">
             <img src="images/project_campus.jpg" alt="Campus Exchange Student Marketplace Platform Mockup" class="project-card__img" loading="lazy" />
@@ -549,18 +841,21 @@
               <span>Bootstrap</span>
             </div>
             <div class="project-card__meta">
-              <span class="project-card__role">Role: Team Member (Team Future Minds)</span>
-              <a href="https://campusexchange.xo.je/Hackathon/?i=1" target="_blank" rel="noopener noreferrer" class="project-card__link project-card__link--live" aria-label="Visit Campus Exchange live website">
-                Live Demo
-                <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg>
-              </a>
+              <span class="project-card__role">Role: Team Future Minds</span>
+              <div class="project-card__actions">
+                <button class="project-card__link" data-open-project="campus">Details</button>
+                <a href="https://campusexchange.xo.je/Hackathon/?i=1" target="_blank" rel="noopener noreferrer" class="project-card__link project-card__link--live" aria-label="Visit Campus Exchange live website">
+                  Live Demo
+                  <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg>
+                </a>
+              </div>
             </div>
           </div>
         </div>
       </article>
 
-      <!-- PROJECT 4: BLINKIT CLONE (FRONTEND WEB APP) -->
-      <article class="project-card" data-reveal data-reveal-delay="300" data-tilt>
+      <!-- PROJECT 4: BLINKIT CLONE (UPDATED LIVE LINK) -->
+      <article class="project-card project-card--wide-on-filter" data-category="frontend" data-reveal data-reveal-delay="240" data-tilt data-spotlight>
         <div class="project-card__inner">
           <div class="project-card__visual">
             <img src="images/project_blinkit.jpg" alt="Blinkit Quick-Commerce Responsive UI Clone" class="project-card__img" loading="lazy" />
@@ -572,11 +867,11 @@
           </div>
           <div class="project-card__content">
             <div class="project-card__status project-card__status--live">
-              <span class="status-pill"></span> Responsive Web Clone
+              <span class="status-pill status-pill--pulse"></span> Live on GitHub Pages
             </div>
             <h3 class="project-card__title">Blinkit UI Clone</h3>
             <p class="project-card__desc">
-              A pixel-perfect responsive clone of the modern Blinkit quick-commerce web app. Replicates core e-commerce patterns including dynamic product categories, sticky cart navigation, clean promotional banners, and responsive mobile-first views.
+              A pixel-perfect responsive clone of the modern Blinkit quick-commerce web app. Replicates core e-commerce patterns including dynamic product categories, sticky cart navigation, promotional banners, and mobile-first views.
             </p>
             <div class="project-card__tech">
               <span>HTML5</span>
@@ -587,10 +882,13 @@
             </div>
             <div class="project-card__meta">
               <span class="project-card__role">Role: Frontend Developer</span>
-              <a href="https://campusexchange.xo.je/Hackathon/?i=1" target="_blank" rel="noopener noreferrer" class="project-card__link" aria-label="Explore Blinkit Clone">
-                Explore Demo
-                <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg>
-              </a>
+              <div class="project-card__actions">
+                <button class="project-card__link" data-open-project="blinkit">Details</button>
+                <a href="https://subhadipgiri123.github.io/blinkit_project_/" target="_blank" rel="noopener noreferrer" class="project-card__link project-card__link--live" aria-label="Visit Blinkit UI Clone live demo">
+                  Live Demo
+                  <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg>
+                </a>
+              </div>
             </div>
           </div>
         </div>
@@ -600,7 +898,7 @@
   </div>
 </section>
 
-<!-- ===================== 04 SKILLS & TOOLKIT ===================== -->
+<!-- ===================== 05 SKILLS & TOOLKIT ===================== -->
 <section id="skills" class="section section--skills" data-section="skills" aria-label="Technical skills and toolkit">
   <div class="container">
     <div class="section-label" data-reveal>VERIFIED COMPETENCIES</div>
@@ -609,110 +907,114 @@
       The core programming languages, frameworks, database architectures, tools, and professional strengths I leverage to build scalable systems.
     </p>
 
-    <div class="skills__groups">
-
-      <!-- GROUP 1: WEB & BACKEND DEVELOPMENT -->
-      <div class="skill-group" data-reveal>
+    <div class="skills__bento">
+      <div class="skill-group skill-group--wide" data-reveal data-spotlight>
         <div class="skill-group__header">
           <div class="skill-group__icon" aria-hidden="true">
             <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><polyline points="16 18 22 12 16 6"/><polyline points="8 6 2 12 8 18"/></svg>
           </div>
-          <h3 class="skill-group__title">Web &amp; Backend Development</h3>
+          <h3 class="skill-group__title">Web &amp; Full-Stack Development</h3>
         </div>
         <div class="skill-group__chips">
-          <div class="skill-chip skill-chip--primary" data-reveal data-reveal-delay="0"><span class="skill-chip__name">PHP</span><span class="skill-chip__level">Core Stack</span></div>
-          <div class="skill-chip skill-chip--primary" data-reveal data-reveal-delay="50"><span class="skill-chip__name">Laravel</span><span class="skill-chip__level">Core Stack</span></div>
-          <div class="skill-chip skill-chip--primary" data-reveal data-reveal-delay="100"><span class="skill-chip__name">MySQL</span><span class="skill-chip__level">Core Stack</span></div>
-          <div class="skill-chip skill-chip--primary" data-reveal data-reveal-delay="150"><span class="skill-chip__name">DBMS &amp; SQL</span><span class="skill-chip__level">Core Stack</span></div>
-          <div class="skill-chip" data-reveal data-reveal-delay="200"><span class="skill-chip__name">JavaScript (ES6+)</span><span class="skill-chip__level">Proficient</span></div>
-          <div class="skill-chip" data-reveal data-reveal-delay="250"><span class="skill-chip__name">HTML5</span><span class="skill-chip__level">Proficient</span></div>
-          <div class="skill-chip" data-reveal data-reveal-delay="300"><span class="skill-chip__name">CSS3</span><span class="skill-chip__level">Proficient</span></div>
-          <div class="skill-chip" data-reveal data-reveal-delay="350"><span class="skill-chip__name">Bootstrap 5</span><span class="skill-chip__level">Proficient</span></div>
+          <div class="skill-chip skill-chip--primary"><span class="skill-chip__name">Laravel</span><span class="skill-chip__level">Core Stack</span></div>
+          <div class="skill-chip skill-chip--primary"><span class="skill-chip__name">PHP</span><span class="skill-chip__level">Core Stack</span></div>
+          <div class="skill-chip skill-chip--primary"><span class="skill-chip__name">MySQL &amp; DBMS</span><span class="skill-chip__level">Core Stack</span></div>
+          <div class="skill-chip skill-chip--primary"><span class="skill-chip__name">REST APIs</span><span class="skill-chip__level">Core Stack</span></div>
+          <div class="skill-chip"><span class="skill-chip__name">JavaScript (ES6+)</span><span class="skill-chip__level">Proficient</span></div>
+          <div class="skill-chip"><span class="skill-chip__name">Tailwind CSS</span><span class="skill-chip__level">Proficient</span></div>
+          <div class="skill-chip"><span class="skill-chip__name">Alpine.js</span><span class="skill-chip__level">Proficient</span></div>
+          <div class="skill-chip"><span class="skill-chip__name">HTML5 &amp; CSS3</span><span class="skill-chip__level">Proficient</span></div>
+          <div class="skill-chip"><span class="skill-chip__name">Bootstrap 5</span><span class="skill-chip__level">Proficient</span></div>
         </div>
       </div>
 
-      <!-- GROUP 2: PROGRAMMING LANGUAGES & CS FUNDAMENTALS -->
-      <div class="skill-group" data-reveal data-reveal-delay="100">
+      <div class="skill-group" data-reveal data-reveal-delay="80" data-spotlight>
         <div class="skill-group__header">
-          <div class="skill-group__icon" aria-hidden="true">
+          <div class="skill-group__icon skill-group__icon--cyan" aria-hidden="true">
             <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><rect x="2" y="3" width="20" height="14" rx="2"/><line x1="8" y1="21" x2="16" y2="21"/><line x1="12" y1="17" x2="12" y2="21"/></svg>
           </div>
-          <h3 class="skill-group__title">Programming Languages &amp; CS Fundamentals</h3>
+          <h3 class="skill-group__title">Languages &amp; CS Core</h3>
         </div>
         <div class="skill-group__chips">
-          <div class="skill-chip skill-chip--cyan" data-reveal data-reveal-delay="0"><span class="skill-chip__name">C Language</span><span class="skill-chip__level">Core Language</span></div>
-          <div class="skill-chip skill-chip--cyan" data-reveal data-reveal-delay="50"><span class="skill-chip__name">Python</span><span class="skill-chip__level">Proficient</span></div>
-          <div class="skill-chip skill-chip--cyan" data-reveal data-reveal-delay="100"><span class="skill-chip__name">Java</span><span class="skill-chip__level">Proficient</span></div>
-          <div class="skill-chip skill-chip--cyan" data-reveal data-reveal-delay="150"><span class="skill-chip__name">Data Structures &amp; Algorithms (DSA)</span><span class="skill-chip__level">Foundation</span></div>
-          <div class="skill-chip skill-chip--cyan" data-reveal data-reveal-delay="200"><span class="skill-chip__name">Object-Oriented Programming (OOP)</span><span class="skill-chip__level">Foundation</span></div>
+          <div class="skill-chip skill-chip--cyan"><span class="skill-chip__name">C Language</span><span class="skill-chip__level">Core</span></div>
+          <div class="skill-chip skill-chip--cyan"><span class="skill-chip__name">Python</span><span class="skill-chip__level">Proficient</span></div>
+          <div class="skill-chip skill-chip--cyan"><span class="skill-chip__name">Java</span><span class="skill-chip__level">Proficient</span></div>
+          <div class="skill-chip skill-chip--cyan"><span class="skill-chip__name">DSA</span><span class="skill-chip__level">Foundation</span></div>
+          <div class="skill-chip skill-chip--cyan"><span class="skill-chip__name">OOP</span><span class="skill-chip__level">Foundation</span></div>
         </div>
       </div>
 
-      <!-- GROUP 3: TOOLS & WORKFLOW -->
-      <div class="skill-group" data-reveal data-reveal-delay="200">
+      <div class="skill-group" data-reveal data-reveal-delay="120" data-spotlight>
         <div class="skill-group__header">
-          <div class="skill-group__icon" aria-hidden="true">
+          <div class="skill-group__icon skill-group__icon--warm" aria-hidden="true">
             <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><circle cx="12" cy="12" r="3"/><path d="M19.4 15a1.65 1.65 0 0 0 .33 1.82l.06.06a2 2 0 0 1 0 2.83 2 2 0 0 1-2.83 0l-.06-.06a1.65 1.65 0 0 0-1.82-.33 1.65 1.65 0 0 0-1 1.51V21a2 2 0 0 1-2 2 2 2 0 0 1-2-2v-.09A1.65 1.65 0 0 0 9 19.4a1.65 1.65 0 0 0-1.82.33l-.06.06a2 2 0 0 1-2.83 0 2 2 0 0 1 0-2.83l.06-.06a1.65 1.65 0 0 0 .33-1.82 1.65 1.65 0 0 0-1.51-1H3a2 2 0 0 1-2-2 2 2 0 0 1 2-2h.09A1.65 1.65 0 0 0 4.6 9a1.65 1.65 0 0 0-.33-1.82l-.06-.06a2 2 0 0 1 0-2.83 2 2 0 0 1 2.83 0l.06.06a1.65 1.65 0 0 0 1.82.33H9a1.65 1.65 0 0 0 1-1.51V3a2 2 0 0 1 2-2 2 2 0 0 1 2 2v.09a1.65 1.65 0 0 0 1 1.51 1.65 1.65 0 0 0 1.82-.33l.06-.06a2 2 0 0 1 2.83 0 2 2 0 0 1 0 2.83l-.06.06a1.65 1.65 0 0 0-.33 1.82V9a1.65 1.65 0 0 0 1.51 1H21a2 2 0 0 1 2 2 2 2 0 0 1-2 2h-.09a1.65 1.65 0 0 0-1.51 1z"/></svg>
           </div>
-          <h3 class="skill-group__title">Tools &amp; Productivity</h3>
+          <h3 class="skill-group__title">Tools &amp; Integrations</h3>
         </div>
         <div class="skill-group__chips">
-          <div class="skill-chip skill-chip--warm" data-reveal data-reveal-delay="0"><span class="skill-chip__name">Git &amp; GitHub</span><span class="skill-chip__level">Version Control</span></div>
-          <div class="skill-chip skill-chip--warm" data-reveal data-reveal-delay="50"><span class="skill-chip__name">Microsoft Office &amp; Excel</span><span class="skill-chip__level">Productivity</span></div>
-          <div class="skill-chip skill-chip--warm" data-reveal data-reveal-delay="100"><span class="skill-chip__name">Database Schema Design</span><span class="skill-chip__level">Architecture</span></div>
-          <div class="skill-chip skill-chip--warm" data-reveal data-reveal-delay="150"><span class="skill-chip__name">REST API Design</span><span class="skill-chip__level">Backend</span></div>
+          <div class="skill-chip skill-chip--warm"><span class="skill-chip__name">Git &amp; GitHub</span><span class="skill-chip__level">VCS</span></div>
+          <div class="skill-chip skill-chip--warm"><span class="skill-chip__name">Database Schema Design</span><span class="skill-chip__level">Architecture</span></div>
+          <div class="skill-chip skill-chip--warm"><span class="skill-chip__name">Gemini AI &amp; Razorpay</span><span class="skill-chip__level">Integrations</span></div>
+          <div class="skill-chip skill-chip--warm"><span class="skill-chip__name">Microsoft Office &amp; Excel</span><span class="skill-chip__level">Productivity</span></div>
         </div>
       </div>
 
-      <!-- GROUP 4: SOFT SKILLS & PROFESSIONAL STRENGTHS -->
-      <div class="skill-group" data-reveal data-reveal-delay="300">
+      <div class="skill-group" data-reveal data-reveal-delay="160" data-spotlight>
         <div class="skill-group__header">
           <div class="skill-group__icon" aria-hidden="true">
             <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/></svg>
           </div>
-          <h3 class="skill-group__title">Soft Skills &amp; Communication</h3>
+          <h3 class="skill-group__title">Soft Skills &amp; Leadership</h3>
         </div>
         <div class="skill-group__chips">
-          <div class="skill-chip" data-reveal data-reveal-delay="0"><span class="skill-chip__name">Teamwork &amp; Collaboration</span><span class="skill-chip__level">Demonstrated</span></div>
-          <div class="skill-chip" data-reveal data-reveal-delay="50"><span class="skill-chip__name">Time Management</span><span class="skill-chip__level">High Speed</span></div>
-          <div class="skill-chip" data-reveal data-reveal-delay="100"><span class="skill-chip__name">Management Leadership</span><span class="skill-chip__level">Team Lead</span></div>
-          <div class="skill-chip" data-reveal data-reveal-delay="150"><span class="skill-chip__name">Effective Communication</span><span class="skill-chip__level">Professional</span></div>
-          <div class="skill-chip" data-reveal data-reveal-delay="200"><span class="skill-chip__name">Critical Thinking</span><span class="skill-chip__level">Analytical</span></div>
-          <div class="skill-chip" data-reveal data-reveal-delay="250"><span class="skill-chip__name">Managing Situation &amp; Pressure</span><span class="skill-chip__level">Hackathon Proven</span></div>
+          <div class="skill-chip"><span class="skill-chip__name">Teamwork &amp; Collaboration</span><span class="skill-chip__level">Demonstrated</span></div>
+          <div class="skill-chip"><span class="skill-chip__name">Management Leadership</span><span class="skill-chip__level">Team Lead</span></div>
+          <div class="skill-chip"><span class="skill-chip__name">Time Management</span><span class="skill-chip__level">High Speed</span></div>
+          <div class="skill-chip"><span class="skill-chip__name">Critical Thinking</span><span class="skill-chip__level">Analytical</span></div>
+          <div class="skill-chip"><span class="skill-chip__name">Pressure Handling</span><span class="skill-chip__level">Hackathon Proven</span></div>
         </div>
       </div>
 
-      <!-- GROUP 5: SPOKEN LANGUAGES -->
-      <div class="skill-group" data-reveal data-reveal-delay="400">
+      <div class="skill-group" data-reveal data-reveal-delay="200" data-spotlight>
         <div class="skill-group__header">
-          <div class="skill-group__icon" aria-hidden="true">
+          <div class="skill-group__icon skill-group__icon--cyan" aria-hidden="true">
             <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><circle cx="12" cy="12" r="10"/><line x1="2" y1="12" x2="22" y2="12"/><path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"/></svg>
           </div>
           <h3 class="skill-group__title">Languages Known</h3>
         </div>
         <div class="skill-group__chips">
           <div class="skill-chip skill-chip--cyan"><span class="skill-chip__name">English</span><span class="skill-chip__level">Fluent</span></div>
-          <div class="skill-chip skill-chip--primary"><span class="skill-chip__name">Bengali</span><span class="skill-chip__level">Fluent / Native</span></div>
+          <div class="skill-chip skill-chip--primary"><span class="skill-chip__name">Bengali</span><span class="skill-chip__level">Native / Fluent</span></div>
           <div class="skill-chip skill-chip--warm"><span class="skill-chip__name">Hindi</span><span class="skill-chip__level">Fluent</span></div>
         </div>
       </div>
-
     </div>
   </div>
 </section>
 
-<!-- ===================== 08 HOW I BUILD ===================== -->
+<!-- ===================== 06 HOW I BUILD ===================== -->
 <section id="process" class="section section--process" data-section="process" aria-label="Engineering approach">
   <div class="container">
-    <div class="section-label" data-reveal>ENGINEERING METHODOLOGY</div>
-    <h2 class="section-title" data-reveal>How I Approach Building Software</h2>
-    <p class="section-description" data-reveal>
-      Whether delivering under a 10-hour hackathon timer or designing multi-role final year platforms, here is my disciplined development flow.
-    </p>
-    <div class="process__grid" id="process-timeline">
+    <div class="process__top-row" data-reveal>
+      <div>
+        <div class="section-label">ENGINEERING METHODOLOGY</div>
+        <h2 class="section-title">How I Approach Building Software</h2>
+        <p class="section-description">
+          Whether delivering under a 10-hour hackathon timer or architecting multi-role production commerce platforms, here is my disciplined engineering workflow.
+        </p>
+      </div>
+      <div class="process__phase-strip" id="process-phase-strip" aria-label="Select engineering phase">
+        <button class="phase-pill is-active" data-phase-btn="0">01 Analysis</button>
+        <button class="phase-pill" data-phase-btn="1">02 Foundation</button>
+        <button class="phase-pill" data-phase-btn="2">03 Interface</button>
+        <button class="phase-pill" data-phase-btn="3">04 Backend</button>
+        <button class="phase-pill" data-phase-btn="4">05 Quality</button>
+        <button class="phase-pill" data-phase-btn="5">06 Production</button>
+      </div>
+    </div>
 
-      <!-- STEP 01 -->
-      <div class="process-card" data-step-index="0" data-reveal>
+    <div class="process__grid" id="process-timeline">
+      <div class="process-card is-highlighted" data-step-index="0" data-reveal data-spotlight>
         <div class="process-card__header">
           <div class="process-card__num-pill">
             <span class="process-card__num">01</span>
@@ -723,7 +1025,7 @@
         <div class="process-card__body">
           <h3 class="process-card__title">Deconstruct the Problem Space</h3>
           <p class="process-card__text">
-            Deeply analyze user workflows &mdash; whether hospital patient booking queues or student exchange bottlenecks &mdash; to define exact data entities, roles, and invariants before writing code.
+            Analyze user workflows &mdash; from hospital appointment queues to AI-assisted goal commerce &mdash; defining exact entities, roles, and invariants before writing code.
           </p>
         </div>
         <div class="process-card__footer">
@@ -731,8 +1033,7 @@
         </div>
       </div>
 
-      <!-- STEP 02 -->
-      <div class="process-card" data-step-index="1" data-reveal data-reveal-delay="100">
+      <div class="process-card" data-step-index="1" data-reveal data-reveal-delay="80" data-spotlight>
         <div class="process-card__header">
           <div class="process-card__num-pill">
             <span class="process-card__num">02</span>
@@ -741,18 +1042,17 @@
           <span class="process-card__tag">Architecture</span>
         </div>
         <div class="process-card__body">
-          <h3 class="process-card__title">Design the Database &amp; Data Flows</h3>
+          <h3 class="process-card__title">Design Relational Data Flows</h3>
           <p class="process-card__text">
-            Establish clean relational schemas with proper foreign keys, indexing, and normalization in MySQL. Clean data foundations make scalable backend controllers straightforward.
+            Establish normalized MySQL schemas with clean foreign keys, composite indexing, and scalable migrations so backend controllers remain predictable.
           </p>
         </div>
         <div class="process-card__footer">
-          <span class="process-card__deliverable">&bull; MySQL Schema &bull; Indexing &bull; Foreign Key Integrity</span>
+          <span class="process-card__deliverable">&bull; MySQL Schema &bull; Indexing &bull; Integrity</span>
         </div>
       </div>
 
-      <!-- STEP 03 -->
-      <div class="process-card" data-step-index="2" data-reveal data-reveal-delay="200">
+      <div class="process-card" data-step-index="2" data-reveal data-reveal-delay="160" data-spotlight>
         <div class="process-card__header">
           <div class="process-card__num-pill">
             <span class="process-card__num">03</span>
@@ -763,16 +1063,15 @@
         <div class="process-card__body">
           <h3 class="process-card__title">Craft User-Focused Interfaces</h3>
           <p class="process-card__text">
-            Build clean, accessible interfaces using semantic HTML5, CSS3, and Bootstrap that minimize cognitive load and guide users to their desired actions seamlessly.
+            Build responsive, accessible UIs using semantic HTML5, Tailwind CSS, Alpine.js, and Bootstrap that reduce cognitive load across desktop and mobile.
           </p>
         </div>
         <div class="process-card__footer">
-          <span class="process-card__deliverable">&bull; Responsive UI &bull; Micro-Interactions &bull; Mobile-First</span>
+          <span class="process-card__deliverable">&bull; Responsive UI &bull; Micro-Interactions &bull; A11y</span>
         </div>
       </div>
 
-      <!-- STEP 04 -->
-      <div class="process-card" data-step-index="3" data-reveal data-reveal-delay="300">
+      <div class="process-card" data-step-index="3" data-reveal data-reveal-delay="240" data-spotlight>
         <div class="process-card__header">
           <div class="process-card__num-pill">
             <span class="process-card__num">04</span>
@@ -783,7 +1082,7 @@
         <div class="process-card__body">
           <h3 class="process-card__title">Implement Secure Backend Logic</h3>
           <p class="process-card__text">
-            Build server-side logic in PHP and Laravel: authentication, session management, CSRF defense, role authorization (RBAC), and clean business service layers.
+            Build server-side systems in PHP and Laravel: authentication, role-based access control (RBAC), CSRF defense, payment webhooks, and clean service layers.
           </p>
         </div>
         <div class="process-card__footer">
@@ -791,8 +1090,7 @@
         </div>
       </div>
 
-      <!-- STEP 05 -->
-      <div class="process-card" data-step-index="4" data-reveal data-reveal-delay="400">
+      <div class="process-card" data-step-index="4" data-reveal data-reveal-delay="320" data-spotlight>
         <div class="process-card__header">
           <div class="process-card__num-pill">
             <span class="process-card__num">05</span>
@@ -803,16 +1101,15 @@
         <div class="process-card__body">
           <h3 class="process-card__title">Test, Debug &amp; Harden</h3>
           <p class="process-card__text">
-            Intentionally stress edge cases: concurrent requests, malformed form inputs, boundary conditions, and responsiveness across varied device viewports.
+            Stress-test edge cases: concurrent order flows, malformed inputs, budget constraints, and responsiveness across varied device viewports.
           </p>
         </div>
         <div class="process-card__footer">
-          <span class="process-card__deliverable">&bull; Edge Case Validation &bull; Cross-Browser &bull; Performance</span>
+          <span class="process-card__deliverable">&bull; Edge Validation &bull; Cross-Browser &bull; Speed</span>
         </div>
       </div>
 
-      <!-- STEP 06 -->
-      <div class="process-card" data-step-index="5" data-reveal data-reveal-delay="500">
+      <div class="process-card" data-step-index="5" data-reveal data-reveal-delay="400" data-spotlight>
         <div class="process-card__header">
           <div class="process-card__num-pill">
             <span class="process-card__num">06</span>
@@ -821,36 +1118,32 @@
           <span class="process-card__tag">Delivery</span>
         </div>
         <div class="process-card__body">
-          <h3 class="process-card__title">Deploy, Gather Feedback &amp; Iterate</h3>
+          <h3 class="process-card__title">Deploy, Monitor &amp; Iterate</h3>
           <p class="process-card__text">
-            Ship to production hosting, monitor runtime stability, gather actual user impressions, and iteratively enhance feature sets for long-term usability.
+            Ship to live production hosting, verify database migrations and live SSL routes, gather real user feedback, and polish continuously.
           </p>
         </div>
         <div class="process-card__footer">
-          <span class="process-card__deliverable">&bull; Live Deployment &bull; Runtime Health &bull; Continuous Polish</span>
+          <span class="process-card__deliverable">&bull; Live Deployment &bull; Runtime Health &bull; Polish</span>
         </div>
       </div>
-
     </div>
   </div>
 </section>
 
-<!-- ===================== 09 EXPERIENCE & EDUCATION ===================== -->
+<!-- ===================== 07 EXPERIENCE & EDUCATION ===================== -->
 <section id="experience" class="section section--experience" data-section="experience" aria-label="Experience, education and achievements">
   <div class="container">
     <div class="section-label" data-reveal>ACADEMIC &amp; PROJECT BACKGROUND</div>
     <h2 class="section-title" data-reveal>Education &amp; Experience</h2>
 
     <div class="timeline__grid">
-
-      <!-- EDUCATION COLUMN -->
       <div class="timeline-col" data-reveal>
         <h3 class="timeline-col__title">
           <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M22 10v6M2 10l10-5 10 5-10 5z"/><path d="M6 12v5c3 3 9 3 12 0v-5"/></svg>
           Education
         </h3>
 
-        <!-- BCA -->
         <div class="timeline-item timeline-item--highlight">
           <div class="timeline-item__year">
             <span>2024 &ndash; Present</span>
@@ -869,7 +1162,6 @@
           </div>
         </div>
 
-        <!-- 12TH -->
         <div class="timeline-item">
           <div class="timeline-item__year">
             <span>2022 &ndash; 2024</span>
@@ -882,7 +1174,6 @@
           </p>
         </div>
 
-        <!-- 10TH -->
         <div class="timeline-item">
           <div class="timeline-item__year">
             <span>Secondary</span>
@@ -894,34 +1185,30 @@
             Completed secondary matriculation.
           </p>
         </div>
-
       </div>
 
-      <!-- EXPERIENCE & PROJECTS COLUMN -->
-      <div class="timeline-col" data-reveal data-reveal-delay="150">
+      <div class="timeline-col" data-reveal data-reveal-delay="120">
         <h3 class="timeline-col__title">
           <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="2" y="7" width="20" height="14" rx="2" ry="2"/><path d="M16 21V5a2 2 0 0 0-2-2h-4a2 2 0 0 0-2 2v16"/></svg>
           Project Track Record
         </h3>
 
-        <!-- LIFECART IN PROCESS -->
         <div class="timeline-item timeline-item--highlight">
           <div class="timeline-item__year">
-            <span>2026 &bull; In Process</span>
-            <span class="project-card__status--in-progress">&bull; Active Dev</span>
+            <span>2026 &bull; Flagship</span>
+            <a href="https://lifecart.infinityfreeapp.com/?i=1" target="_blank" rel="noopener noreferrer" class="project-card__status--live">&bull; Live Deployed &nearr;</a>
           </div>
-          <div class="timeline-item__title">LifeCart &mdash; Goal-Based Commerce Platform</div>
-          <div class="timeline-item__org">Final-Year Project &bull; Laravel &amp; PHP</div>
+          <div class="timeline-item__title">LifeCart &mdash; AI Goal Commerce Platform</div>
+          <div class="timeline-item__org">Full-Stack Architect &bull; Laravel, MySQL &amp; Gemini AI</div>
           <p class="timeline-item__desc">
-            Architecting a multi-role e-commerce platform with automated solution packaging, multi-seller split orders, and life-cycle warranty tracking.
+            Shipped an AI-powered goal commerce marketplace with multi-role portals (Customer, Seller, Service Provider, Admin), compatibility bundles, Razorpay/COD, and installation booking.
           </p>
         </div>
 
-        <!-- SUNRISE HEALTH CENTER -->
         <div class="timeline-item">
           <div class="timeline-item__year">
             <span>Nov 2025 &ndash; Apr 2026</span>
-            <span class="project-card__status--live">&bull; Deployed</span>
+            <a href="https://sunrishhealthcenter.ifree.page/" target="_blank" rel="noopener noreferrer" class="project-card__status--live">&bull; Deployed &nearr;</a>
           </div>
           <div class="timeline-item__title">Sunrise Health Center HMS</div>
           <div class="timeline-item__org">Full-Stack Developer &bull; PHP &amp; MySQL</div>
@@ -930,11 +1217,10 @@
           </p>
         </div>
 
-        <!-- CAMPUS EXCHANGE -->
         <div class="timeline-item">
           <div class="timeline-item__year">
             <span>College Hackathon 2026</span>
-            <span class="project-card__status--hackathon">&bull; 10h Sprint</span>
+            <a href="https://campusexchange.xo.je/Hackathon/?i=1" target="_blank" rel="noopener noreferrer" class="project-card__status--hackathon">&bull; 10h Sprint &nearr;</a>
           </div>
           <div class="timeline-item__title">Campus Exchange Platform</div>
           <div class="timeline-item__org">Team Future Minds &bull; Full-Stack</div>
@@ -942,17 +1228,14 @@
             Designed and shipped a secure campus marketplace for student study materials, textbooks, and notes under high-pressure hackathon constraints.
           </p>
         </div>
-
       </div>
 
-      <!-- ACHIEVEMENTS & HACKATHONS COLUMN -->
-      <div class="timeline-col" data-reveal data-reveal-delay="300">
+      <div class="timeline-col" data-reveal data-reveal-delay="240">
         <h3 class="timeline-col__title">
           <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="12" cy="8" r="7"/><polyline points="8.21 13.89 7 23 12 20 17 23 15.79 13.88"/></svg>
           Achievements &amp; Hackathons
         </h3>
 
-        <!-- HACKATHON 2026 -->
         <div class="timeline-item timeline-item--highlight">
           <div class="timeline-item__year">2026 Hackathon</div>
           <div class="timeline-item__title">Team Member &bull; Team Future Minds</div>
@@ -962,7 +1245,6 @@
           </p>
         </div>
 
-        <!-- ACADEMIC EXCELLENCE -->
         <div class="timeline-item">
           <div class="timeline-item__year">2024 &ndash; Present</div>
           <div class="timeline-item__title">Consistent Academic Distinction</div>
@@ -972,28 +1254,23 @@
           </p>
         </div>
 
-        <!-- PRODUCTION DEPLOYMENT -->
         <div class="timeline-item">
-          <div class="timeline-item__year">Live Deployment</div>
-          <div class="timeline-item__title">Independent Web Production</div>
-          <div class="timeline-item__org">Production Hosting &amp; Domain Management</div>
+          <div class="timeline-item__year">Live Production</div>
+          <div class="timeline-item__title">Multi-Platform Web Deployment</div>
+          <div class="timeline-item__org">Production Hosting &amp; GitHub Pages</div>
           <p class="timeline-item__desc">
-            Successfully deployed multiple live database-driven web platforms online with active user workflows and database persistence.
+            Deployed four live web applications online &mdash; including LifeCart, Sunrise Health Center, Campus Exchange, and the Blinkit UI Clone.
           </p>
         </div>
-
       </div>
-
     </div>
   </div>
 </section>
 
-<!-- ===================== 10 ABOUT SUBHADIP GIRI ===================== -->
+<!-- ===================== 08 ABOUT SUBHADIP GIRI ===================== -->
 <section id="about" class="section section--about" data-section="about" aria-label="About Subhadip Giri">
   <div class="container">
     <div class="about__split">
-
-      <!-- Left: Statement -->
       <div class="about__statement" data-reveal>
         <div class="section-label">ABOUT SUBHADIP</div>
         <blockquote class="about__quote">
@@ -1009,103 +1286,116 @@
         </div>
       </div>
 
-      <!-- Right: Portrait + Bio -->
-      <div class="about__bio-wrap" data-reveal data-reveal-delay="200">
+      <div class="about__bio-wrap" data-reveal data-reveal-delay="160">
         <div class="about__photo-frame">
-          <img src="images/my_picture.png" alt="Subhadip Giri — Full-Stack Web Developer portrait" class="about__photo" loading="lazy" />
+          <img src="images/my_picture.png" alt="Subhadip Giri — Full-Stack Web Developer portrait" class="about__photo" loading="lazy" width="280" height="373" />
         </div>
         <div class="about__bio">
           <p>
             I am a passionate BCA student at Contai College of Learning and Management Science (affiliated with MAKAUT University) with strong technical skills in Web Development and a commitment to building scalable, user-focused applications.
           </p>
           <p>
-            My primary technical stack centers around PHP, Laravel, MySQL, and modern frontend technologies. I have built and shipped full-scale solutions like <strong>Sunrise Health Center</strong> (a production Hospital Management System) and <strong>Campus Exchange</strong> (a student study material marketplace developed during a 10-hour college hackathon with Team Future Minds).
+            My core technical stack centers around PHP, Laravel, MySQL, and modern frontend technologies. I have engineered and deployed production solutions including <strong>LifeCart</strong> (an AI-powered goal-based smart commerce marketplace), <strong>Sunrise Health Center</strong> (a Hospital Management System), <strong>Campus Exchange</strong> (built during a 10-hour college hackathon with Team Future Minds), and a responsive <strong>Blinkit UI Clone</strong>.
           </p>
           <p>
-            Currently, I am actively engineering <strong>LifeCart</strong> &mdash; my flagship final-year goal-based smart commerce platform. I am a disciplined problem solver, quick learner, and eager to contribute as an entry-level Software Developer or Full-Stack Engineer.
+            I am a disciplined problem solver, quick learner, and eager to contribute as an entry-level Software Developer or Full-Stack Engineer.
           </p>
         </div>
       </div>
-
     </div>
   </div>
 </section>
 
-<!-- ===================== 11 CONTACT & HIRE ===================== -->
+<!-- ===================== 09 CONTACT & HIRE ===================== -->
 <section id="contact" class="section section--contact" data-section="contact" aria-label="Contact Subhadip Giri">
   <div class="container">
     <div class="contact__inner">
       <div class="section-label" data-reveal>GET IN TOUCH</div>
       <h2 class="contact__headline" data-reveal>
-        Let's Build Something <span class="text--accent">Meaningful Together.</span>
+        Let's Build Something <span class="text--gradient">Meaningful Together.</span>
       </h2>
       <p class="contact__sub" data-reveal>
-        I am currently open to entry-level software engineering roles, internships, full-stack opportunities, and technical projects.
+        I am currently open to entry-level software engineering roles, internships, full-stack opportunities, and technical collaborations.
       </p>
+
+      <!-- Interactive Quick Pitch Builder -->
+      <div class="inquiry-box" data-reveal data-spotlight>
+        <div class="inquiry-box__header">
+          <span class="inquiry-box__title">Quick Connect Composer</span>
+          <span class="inquiry-box__sub">Select an intent to draft a direct email instantly</span>
+        </div>
+        <div class="inquiry-topics" role="group" aria-label="Select inquiry type">
+          <button class="inquiry-topic is-active" data-topic="Full-Time Software Developer Role">Full-Time Role</button>
+          <button class="inquiry-topic" data-topic="Software Engineering Internship">Internship</button>
+          <button class="inquiry-topic" data-topic="Full-Stack Freelance Project">Freelance Project</button>
+          <button class="inquiry-topic" data-topic="Technical Collaboration">Collaboration</button>
+        </div>
+        <div class="inquiry-box__row">
+          <input type="text" id="inquiry-name" class="inquiry-input" placeholder="Your name or company (optional)" aria-label="Your name or company" />
+          <a href="mailto:subhadipgiri12345@gmail.com?subject=Full-Time%20Software%20Developer%20Role%20-%20Subhadip%20Giri" id="inquiry-send" class="btn btn--primary">
+            <span>Compose Email</span>
+            <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+          </a>
+        </div>
+      </div>
 
       <div class="contact__actions" data-reveal>
         <a href="Subhadip_Giri_CV.pdf" target="_blank" rel="noopener noreferrer" class="btn btn--primary btn--lg" data-magnetic aria-label="View and Download Subhadip Giri CV">
           <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14 2 14 8 20 8"/><line x1="16" y1="13" x2="8" y2="13"/><line x1="16" y1="17" x2="8" y2="17"/></svg>
           View / Download CV
         </a>
-        <a href="mailto:subhadipgiri12345@gmail.com" class="btn btn--ghost btn--lg" data-magnetic aria-label="Send email to Subhadip Giri">
-          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>
-          subhadipgiri12345@gmail.com
-        </a>
-        <a href="tel:+917501772638" class="btn btn--ghost btn--lg" data-magnetic aria-label="Call Subhadip Giri">
-          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
-          +91 7501772638
-        </a>
         <a href="https://www.linkedin.com/in/subhadip-giri-7132bb363/" class="btn btn--ghost btn--lg" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn Profile">
           <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6zM2 9h4v12H2z"/><circle cx="4" cy="4" r="2"/></svg>
-          LinkedIn Profile
+          LinkedIn
         </a>
         <a href="https://github.com/Subhadipgiri123" class="btn btn--ghost btn--lg" target="_blank" rel="noopener noreferrer" aria-label="GitHub Profile">
           <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"/></svg>
-          GitHub Profile
+          GitHub
         </a>
       </div>
 
-      <!-- Info Cards Strip -->
-      <div class="contact__info-grid" data-reveal data-reveal-delay="150">
-        <div class="contact-card">
-          <span class="contact-card__label">Email Address</span>
+      <div class="contact__info-grid" data-reveal data-reveal-delay="120">
+        <div class="contact-card" data-spotlight>
+          <div class="contact-card__top">
+            <span class="contact-card__label">Email Address</span>
+            <button class="copy-btn" data-copy="subhadipgiri12345@gmail.com" aria-label="Copy email address">Copy</button>
+          </div>
           <span class="contact-card__val"><a href="mailto:subhadipgiri12345@gmail.com">subhadipgiri12345@gmail.com</a></span>
         </div>
-        <div class="contact-card">
-          <span class="contact-card__label">Contact Number</span>
+        <div class="contact-card" data-spotlight>
+          <div class="contact-card__top">
+            <span class="contact-card__label">Contact Number</span>
+            <button class="copy-btn" data-copy="+91 7501772638" aria-label="Copy phone number">Copy</button>
+          </div>
           <span class="contact-card__val"><a href="tel:+917501772638">+91 7501772638</a></span>
         </div>
-        <div class="contact-card">
-          <span class="contact-card__label">Residential Location</span>
+        <div class="contact-card" data-spotlight>
+          <div class="contact-card__top">
+            <span class="contact-card__label">Residential Location</span>
+          </div>
           <span class="contact-card__val">Contai, East Medinipur, WB, 721442</span>
         </div>
-        <div class="contact-card">
-          <span class="contact-card__label">Curriculum Vitae</span>
-          <span class="contact-card__val"><a href="Subhadip_Giri_CV.pdf" target="_blank" rel="noopener noreferrer" style="color:var(--heading);font-weight:700;">Subhadip_Giri_CV.pdf &rarr;</a></span>
+        <div class="contact-card" data-spotlight>
+          <div class="contact-card__top">
+            <span class="contact-card__label">Curriculum Vitae</span>
+          </div>
+          <span class="contact-card__val"><a href="Subhadip_Giri_CV.pdf" target="_blank" rel="noopener noreferrer" class="contact-card__cv-link">Subhadip_Giri_CV.pdf &rarr;</a></span>
         </div>
       </div>
-
     </div>
   </div>
 </section>
 
 </main>
 
-<!-- ===================== 12 FOOTER ===================== -->
+<!-- ===================== 10 FOOTER ===================== -->
 <footer id="footer" class="footer" role="contentinfo">
-
-  <!-- Top Divider Bar -->
   <div class="footer__top-bar" aria-hidden="true">
     <div class="footer__top-bar-glow"></div>
   </div>
 
   <div class="container">
-
-    <!-- Main Footer Grid -->
     <div class="footer__grid">
-
-      <!-- Brand Column -->
       <div class="footer__brand-col">
         <a href="#hero" class="footer__logo" aria-label="Subhadip Giri — Back to top">
           <div class="footer__logo-avatar">
@@ -1118,9 +1408,8 @@
           </div>
         </a>
         <p class="footer__bio">
-          BCA student from Contai, West Bengal — building scalable, user-focused web systems with PHP, Laravel & MySQL.
+          BCA student from Contai, West Bengal &mdash; building scalable, user-focused web systems with PHP, Laravel &amp; MySQL.
         </p>
-        <!-- Social Row -->
         <div class="footer__socials">
           <a href="https://github.com/Subhadipgiri123" class="footer__social" target="_blank" rel="noopener noreferrer" aria-label="GitHub">
             <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 00-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0020 4.77 5.07 5.07 0 0019.91 1S18.73.65 16 2.48a13.38 13.38 0 00-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 005 4.77a5.44 5.44 0 00-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 009 18.13V22"/></svg>
@@ -1137,11 +1426,11 @@
         </div>
       </div>
 
-      <!-- Navigation Column -->
       <div class="footer__nav-col">
         <h4 class="footer__col-label">Navigation</h4>
         <nav class="footer__nav" aria-label="Footer site navigation">
           <a href="#hero" class="footer__nav-link">Home</a>
+          <a href="#lifecart" class="footer__nav-link">LifeCart</a>
           <a href="#projects" class="footer__nav-link">Projects</a>
           <a href="#skills" class="footer__nav-link">Skills</a>
           <a href="#process" class="footer__nav-link">Approach</a>
@@ -1151,28 +1440,26 @@
         </nav>
       </div>
 
-      <!-- Stack Column -->
       <div class="footer__stack-col">
         <h4 class="footer__col-label">Tech Stack</h4>
         <div class="footer__stack-tags">
-          <span class="footer__stack-tag">PHP</span>
           <span class="footer__stack-tag footer__stack-tag--accent">Laravel</span>
+          <span class="footer__stack-tag">PHP</span>
           <span class="footer__stack-tag footer__stack-tag--cyan">MySQL</span>
+          <span class="footer__stack-tag">Tailwind CSS</span>
+          <span class="footer__stack-tag">Alpine.js</span>
           <span class="footer__stack-tag">JavaScript</span>
-          <span class="footer__stack-tag">HTML / CSS</span>
-          <span class="footer__stack-tag footer__stack-tag--warm">REST APIs</span>
-          <span class="footer__stack-tag">DSA</span>
+          <span class="footer__stack-tag footer__stack-tag--warm">Gemini AI</span>
           <span class="footer__stack-tag">Git</span>
         </div>
       </div>
 
-      <!-- Contact Column -->
       <div class="footer__contact-col">
         <h4 class="footer__col-label">Get in Touch</h4>
         <div class="footer__contact-items">
           <a href="mailto:subhadipgiri12345@gmail.com" class="footer__contact-item">
             <div class="footer__contact-icon">
-              <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>
+              <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>
             </div>
             <div>
               <span class="footer__contact-label">Email</span>
@@ -1181,7 +1468,7 @@
           </a>
           <a href="tel:+917501772638" class="footer__contact-item">
             <div class="footer__contact-icon">
-              <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07A19.5 19.5 0 0 1 4.69 12a19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 3.6 1h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 8.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+              <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-4.69-4.69 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 3.6 1h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 8.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
             </div>
             <div>
               <span class="footer__contact-label">Phone</span>
@@ -1190,7 +1477,7 @@
           </a>
           <div class="footer__contact-item footer__contact-item--static">
             <div class="footer__contact-icon">
-              <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
+              <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
             </div>
             <div>
               <span class="footer__contact-label">Location</span>
@@ -1198,16 +1485,14 @@
             </div>
           </div>
           <a href="Subhadip_Giri_CV.pdf" class="footer__cv-link" target="_blank" rel="noopener noreferrer">
-            <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14 2 14 8 20 8"/><line x1="16" y1="13" x2="8" y2="13"/><line x1="16" y1="17" x2="8" y2="17"/></svg>
+            <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14 2 14 8 20 8"/><line x1="16" y1="13" x2="8" y2="13"/><line x1="16" y1="17" x2="8" y2="17"/></svg>
             <span>Download CV PDF</span>
             <span class="footer__cv-badge">2026</span>
           </a>
         </div>
       </div>
+    </div>
 
-    </div><!-- /footer__grid -->
-
-    <!-- Bottom Bar -->
     <div class="footer__bottom">
       <div class="footer__bottom-left">
         <span class="footer__availability-dot" aria-hidden="true"></span>
@@ -1217,27 +1502,82 @@
         &copy; 2026 Subhadip Giri &mdash; All rights reserved.
       </div>
       <a href="#hero" class="footer__back-top" aria-label="Back to top">
-        <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M18 15l-6-6-6 6"/></svg>
+        <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" aria-hidden="true"><path d="M18 15l-6-6-6 6"/></svg>
         <span>Back to top</span>
       </a>
     </div>
-
   </div>
 </footer>
 
-<!-- ===================== FLOATING LUXURY CV DOCK PILL ===================== -->
+<!-- FLOATING CV DOCK -->
 <div class="floating-cv" id="floating-cv">
   <button class="floating-cv__btn" id="floating-cv-btn" aria-label="Quick View Subhadip Giri's CV">
     <span class="floating-cv__dot"></span>
     <span class="floating-cv__icon">
-      <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14 2 14 8 20 8"/><line x1="16" y1="13" x2="8" y2="13"/><line x1="16" y1="17" x2="8" y2="17"/></svg>
+      <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14 2 14 8 20 8"/><line x1="16" y1="13" x2="8" y2="13"/><line x1="16" y1="17" x2="8" y2="17"/></svg>
     </span>
     <span class="floating-cv__text">Subhadip's CV</span>
     <span class="floating-cv__tag">VIEW</span>
   </button>
 </div>
 
-<!-- ===================== INTERACTIVE CV PREVIEW MODAL ===================== -->
+<!-- COMMAND PALETTE MODAL (CTRL+K) -->
+<div class="cmd-modal" id="cmd-modal" role="dialog" aria-modal="true" aria-label="Quick Command Palette" hidden>
+  <div class="cmd-modal__backdrop" id="cmd-modal-backdrop"></div>
+  <div class="cmd-modal__panel">
+    <div class="cmd-modal__search-wrap">
+      <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.3-4.3"/></svg>
+      <input type="text" id="cmd-input" class="cmd-modal__input" placeholder="Type a command, project, or section..." autocomplete="off" />
+      <button class="cmd-modal__esc" id="cmd-modal-close">ESC</button>
+    </div>
+    <div class="cmd-modal__list" id="cmd-list" role="listbox"></div>
+  </div>
+</div>
+
+<!-- PROJECT CASE STUDY MODAL -->
+<div class="project-modal" id="project-modal" role="dialog" aria-modal="true" aria-label="Project Case Study" hidden>
+  <div class="project-modal__backdrop" id="project-modal-backdrop"></div>
+  <div class="project-modal__card">
+    <div class="project-modal__header">
+      <div>
+        <span class="project-modal__eyebrow" id="pm-eyebrow">CASE STUDY</span>
+        <h3 class="project-modal__title" id="pm-title">Project Title</h3>
+      </div>
+      <button class="cv-modal__close" id="project-modal-close" aria-label="Close Project Modal">
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg>
+      </button>
+    </div>
+    <div class="project-modal__body">
+      <div class="project-modal__visual">
+        <img src="" alt="" id="pm-img" />
+      </div>
+      <div class="project-modal__grid">
+        <div>
+          <h4 class="project-modal__label">Problem Solved</h4>
+          <p class="project-modal__text" id="pm-problem"></p>
+        </div>
+        <div>
+          <h4 class="project-modal__label">Architecture &amp; Delivery</h4>
+          <p class="project-modal__text" id="pm-solution"></p>
+        </div>
+      </div>
+      <div class="project-modal__highlights-wrap">
+        <h4 class="project-modal__label">Key Engineering Highlights</h4>
+        <ul class="project-modal__highlights" id="pm-highlights"></ul>
+      </div>
+      <div class="project-modal__footer">
+        <div class="project-card__tech" id="pm-tech"></div>
+        <a href="#" target="_blank" rel="noopener noreferrer" id="pm-live-link" class="btn btn--primary">
+          <span class="btn__live-dot" aria-hidden="true"></span>
+          <span>Launch Live Site</span>
+          <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg>
+        </a>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- INTERACTIVE CV MODAL -->
 <div class="cv-modal" id="cv-modal" role="dialog" aria-modal="true" aria-label="Subhadip Giri Curriculum Vitae" hidden>
   <div class="cv-modal__backdrop" id="cv-modal-backdrop"></div>
   <div class="cv-modal__container">
@@ -1249,15 +1589,15 @@
       </div>
       <div class="cv-modal__actions">
         <a href="Subhadip_Giri_CV.pdf" target="_blank" rel="noopener noreferrer" class="cv-modal__action-btn" aria-label="Open CV in new tab">
-          <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg>
+          <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg>
           <span>Open Tab</span>
         </a>
         <a href="Subhadip_Giri_CV.pdf" download="Subhadip_Giri_CV.pdf" class="cv-modal__action-btn cv-modal__action-btn--primary" aria-label="Download CV PDF">
-          <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" y1="15" x2="12" y2="3"/></svg>
+          <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" y1="15" x2="12" y2="3"/></svg>
           <span>Download PDF</span>
         </a>
         <button class="cv-modal__close" id="cv-modal-close" aria-label="Close CV Modal">
-          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg>
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg>
         </button>
       </div>
     </div>
@@ -1267,11 +1607,15 @@
   </div>
 </div>
 
+<!-- TOAST NOTIFICATION -->
+<div class="toast" id="toast" role="status" aria-live="polite" hidden></div>
+
 <!-- Application JS Modules -->
 <script src="js/utils.js"></script>
 <script src="js/navbar.js"></script>
 <script src="js/animations.js"></script>
 <script src="js/hero.js"></script>
+<script src="js/lifecart.js"></script>
 <script src="js/process.js"></script>
 <script src="js/theme.js"></script>
 <script src="js/main.js"></script>

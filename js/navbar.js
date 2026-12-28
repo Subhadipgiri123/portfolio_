@@ -53,7 +53,7 @@ const Navbar = {
           this.links.forEach(link => link.classList.toggle('is-active', link.getAttribute('data-nav') === id));
         }
       });
-    }, { threshold: 0.35 });
+    }, { rootMargin: '-35% 0px -55% 0px', threshold: 0 });
     sections.forEach(s => observer.observe(s));
   }
 };
